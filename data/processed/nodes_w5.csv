@@ -1,0 +1,2041 @@
+window,country,out_degree,in_degree,cow,role
+1950-1954,Australia,1,3,900,both
+1950-1954,Canada,22,2,20,both
+1950-1954,Czechoslovakia,7,1,315,both
+1950-1954,Finland,1,1,375,both
+1950-1954,France,12,5,220,both
+1950-1954,Germany,2,0,260,supplier_only
+1950-1954,Iran,1,1,630,both
+1950-1954,Israel,1,7,666,both
+1950-1954,Italy,9,3,325,both
+1950-1954,Japan,2,2,740,both
+1950-1954,Mexico,1,1,70,both
+1950-1954,Netherlands,5,3,210,both
+1950-1954,Norway,3,3,385,both
+1950-1954,Soviet Union,11,3,365,both
+1950-1954,Sweden,5,3,380,both
+1950-1954,United Kingdom,39,2,200,both
+1950-1954,United States,53,2,2,both
+1955-1959,Australia,1,3,900,both
+1955-1959,Belgium,1,4,211,both
+1955-1959,Canada,23,2,20,both
+1955-1959,China,3,1,710,both
+1955-1959,Cuba,1,4,40,both
+1955-1959,Czechoslovakia,10,2,315,both
+1955-1959,Egypt,4,6,651,both
+1955-1959,Finland,1,5,375,both
+1955-1959,France,28,5,220,both
+1955-1959,Germany,5,9,260,both
+1955-1959,Guatemala,1,3,90,both
+1955-1959,Hungary,2,1,310,both
+1955-1959,India,1,6,750,both
+1955-1959,Iraq,1,4,645,both
+1955-1959,Israel,4,3,666,both
+1955-1959,Italy,10,4,325,both
+1955-1959,Japan,5,2,740,both
+1955-1959,Jordan,1,4,663,both
+1955-1959,Netherlands,6,6,210,both
+1955-1959,Nicaragua,2,4,93,both
+1955-1959,Norway,1,5,385,both
+1955-1959,Romania,1,2,360,both
+1955-1959,Saudi Arabia,1,4,670,both
+1955-1959,South Africa,1,4,560,both
+1955-1959,Soviet Union,20,2,365,both
+1955-1959,Sweden,10,4,380,both
+1955-1959,Switzerland,1,4,225,both
+1955-1959,Turkiye,1,3,640,both
+1955-1959,Ukraine,1,0,369,supplier_only
+1955-1959,United Kingdom,50,4,200,both
+1955-1959,United States,61,2,2,both
+1955-1959,Yugoslavia,3,3,345,both
+1960-1964,Argentina,1,4,160,both
+1960-1964,Australia,2,6,900,both
+1960-1964,Belgium,1,3,211,both
+1960-1964,Brazil,2,6,140,both
+1960-1964,Canada,18,3,20,both
+1960-1964,China,4,1,710,both
+1960-1964,Czechoslovakia,12,1,315,both
+1960-1964,Denmark,2,6,390,both
+1960-1964,East Germany (GDR),3,1,265,both
+1960-1964,Egypt,2,4,651,both
+1960-1964,Finland,2,6,375,both
+1960-1964,France,54,5,220,both
+1960-1964,Germany,20,9,260,both
+1960-1964,Greece,1,2,350,both
+1960-1964,Indonesia,1,10,850,both
+1960-1964,Iran,1,2,630,both
+1960-1964,Iraq,1,2,645,both
+1960-1964,Israel,2,5,666,both
+1960-1964,Italy,14,6,325,both
+1960-1964,Japan,4,5,740,both
+1960-1964,Morocco,1,4,600,both
+1960-1964,Netherlands,10,7,210,both
+1960-1964,Norway,5,5,385,both
+1960-1964,Poland,2,1,290,both
+1960-1964,South Africa,1,4,560,both
+1960-1964,Soviet Union,32,4,365,both
+1960-1964,Spain,1,4,230,both
+1960-1964,Sweden,7,6,380,both
+1960-1964,Switzerland,12,4,225,both
+1960-1964,United Kingdom,46,5,200,both
+1960-1964,United States,70,5,2,both
+1960-1964,Uruguay,1,2,165,both
+1960-1964,Yugoslavia,2,4,345,both
+1960-1964,Zimbabwe,1,2,552,both
+1965-1969,Algeria,1,2,615,both
+1965-1969,Argentina,1,7,160,both
+1965-1969,Australia,2,8,900,both
+1965-1969,Austria,1,6,305,both
+1965-1969,Belgium,2,5,211,both
+1965-1969,Brazil,2,5,140,both
+1965-1969,Canada,24,4,20,both
+1965-1969,China,6,2,710,both
+1965-1969,Costa Rica,1,1,94,both
+1965-1969,Czechoslovakia,18,2,315,both
+1965-1969,Denmark,3,7,390,both
+1965-1969,East Germany (GDR),1,2,265,both
+1965-1969,Egypt,3,3,651,both
+1965-1969,Finland,2,5,375,both
+1965-1969,France,63,3,220,both
+1965-1969,Germany,24,9,260,both
+1965-1969,Greece,1,6,350,both
+1965-1969,Hungary,3,2,310,both
+1965-1969,India,1,9,750,both
+1965-1969,Iran,1,6,630,both
+1965-1969,Israel,4,10,666,both
+1965-1969,Italy,28,4,325,both
+1965-1969,Japan,5,5,740,both
+1965-1969,Kuwait,1,4,690,both
+1965-1969,Lebanon,1,2,660,both
+1965-1969,Morocco,1,5,600,both
+1965-1969,Netherlands,10,4,210,both
+1965-1969,New Zealand,3,2,920,both
+1965-1969,Norway,5,8,385,both
+1965-1969,Pakistan,1,7,770,both
+1965-1969,Poland,3,3,290,both
+1965-1969,Saudi Arabia,1,5,670,both
+1965-1969,Senegal,1,1,433,both
+1965-1969,South Africa,3,6,560,both
+1965-1969,Soviet Union,37,4,365,both
+1965-1969,Spain,3,4,230,both
+1965-1969,Sudan,1,6,625,both
+1965-1969,Sweden,8,7,380,both
+1965-1969,Switzerland,17,4,225,both
+1965-1969,Taiwan,1,2,713,both
+1965-1969,Uganda,1,6,500,both
+1965-1969,United Kingdom,51,5,200,both
+1965-1969,United States,78,5,2,both
+1965-1969,Venezuela,1,5,101,both
+1965-1969,Yugoslavia,4,3,345,both
+1970-1974,Argentina,2,8,160,both
+1970-1974,Australia,7,8,900,both
+1970-1974,Belgium,1,6,211,both
+1970-1974,Brazil,3,7,140,both
+1970-1974,Canada,25,4,20,both
+1970-1974,China,13,1,710,both
+1970-1974,Cote d'Ivoire,1,2,437,both
+1970-1974,Czechoslovakia,14,3,315,both
+1970-1974,East Germany (GDR),1,2,265,both
+1970-1974,Egypt,2,6,651,both
+1970-1974,Finland,3,4,375,both
+1970-1974,France,70,5,220,both
+1970-1974,Gabon,1,2,481,both
+1970-1974,Germany,33,6,260,both
+1970-1974,Hungary,2,2,310,both
+1970-1974,India,4,9,750,both
+1970-1974,Indonesia,1,5,850,both
+1970-1974,Iran,6,9,630,both
+1970-1974,Israel,8,7,666,both
+1970-1974,Italy,41,5,325,both
+1970-1974,Japan,3,5,740,both
+1970-1974,Jordan,2,3,663,both
+1970-1974,Libya,1,7,620,both
+1970-1974,Malaysia,1,10,820,both
+1970-1974,Netherlands,21,4,210,both
+1970-1974,New Zealand,5,2,920,both
+1970-1974,Niger,1,2,436,both
+1970-1974,North Korea,1,2,731,both
+1970-1974,Norway,3,4,385,both
+1970-1974,Pakistan,1,10,770,both
+1970-1974,Poland,6,1,290,both
+1970-1974,Portugal,4,7,235,both
+1970-1974,Romania,3,4,360,both
+1970-1974,Saudi Arabia,1,3,670,both
+1970-1974,Singapore,1,11,830,both
+1970-1974,South Africa,3,5,560,both
+1970-1974,South Korea,1,2,732,both
+1970-1974,South Vietnam,1,4,817,both
+1970-1974,Soviet Union,36,3,365,both
+1970-1974,Spain,2,6,230,both
+1970-1974,Sweden,13,8,380,both
+1970-1974,Switzerland,12,5,225,both
+1970-1974,Syria,1,4,652,both
+1970-1974,Taiwan,1,1,713,both
+1970-1974,United Arab Emirates,1,5,696,both
+1970-1974,United Kingdom,64,6,200,both
+1970-1974,United States,81,5,2,both
+1970-1974,Yugoslavia,4,6,345,both
+1975-1979,Angola,1,7,540,both
+1975-1979,Argentina,2,10,160,both
+1975-1979,Australia,5,4,900,both
+1975-1979,Austria,5,4,305,both
+1975-1979,Belgium,1,6,211,both
+1975-1979,Brazil,8,8,140,both
+1975-1979,Canada,34,4,20,both
+1975-1979,Chile,1,8,155,both
+1975-1979,China,15,2,710,both
+1975-1979,Cuba,2,2,40,both
+1975-1979,Czechoslovakia,13,3,315,both
+1975-1979,DR Congo,1,7,490,both
+1975-1979,Denmark,1,6,390,both
+1975-1979,East Germany (GDR),4,3,265,both
+1975-1979,Egypt,5,7,651,both
+1975-1979,Finland,1,5,375,both
+1975-1979,France,73,4,220,both
+1975-1979,Germany,56,7,260,both
+1975-1979,Ghana,1,5,452,both
+1975-1979,Guyana,1,3,110,both
+1975-1979,Hungary,1,2,310,both
+1975-1979,India,2,11,750,both
+1975-1979,Indonesia,1,9,850,both
+1975-1979,Iran,4,8,630,both
+1975-1979,Israel,16,5,666,both
+1975-1979,Italy,44,4,325,both
+1975-1979,Japan,2,6,740,both
+1975-1979,Jordan,2,4,663,both
+1975-1979,Kuwait,1,5,690,both
+1975-1979,Libya,4,10,620,both
+1975-1979,Morocco,1,7,600,both
+1975-1979,Mozambique,1,4,541,both
+1975-1979,Netherlands,22,7,210,both
+1975-1979,New Zealand,1,2,920,both
+1975-1979,North Korea,2,2,731,both
+1975-1979,Norway,2,4,385,both
+1975-1979,Oman,1,8,698,both
+1975-1979,Panama,1,3,95,both
+1975-1979,Poland,8,1,290,both
+1975-1979,Portugal,6,6,235,both
+1975-1979,Romania,5,4,360,both
+1975-1979,Saudi Arabia,1,6,670,both
+1975-1979,Senegal,1,3,433,both
+1975-1979,Singapore,4,12,830,both
+1975-1979,South Africa,1,7,560,both
+1975-1979,South Korea,1,5,732,both
+1975-1979,South Yemen,1,2,680,both
+1975-1979,Soviet Union,47,5,365,both
+1975-1979,Spain,6,9,230,both
+1975-1979,Sweden,15,6,380,both
+1975-1979,Switzerland,28,4,225,both
+1975-1979,Taiwan,1,3,713,both
+1975-1979,United Kingdom,74,8,200,both
+1975-1979,United States,83,8,2,both
+1975-1979,Venezuela,1,6,101,both
+1975-1979,Yugoslavia,6,8,345,both
+1980-1984,Algeria,1,6,615,both
+1980-1984,Angola,1,7,540,both
+1980-1984,Argentina,3,14,160,both
+1980-1984,Australia,8,6,900,both
+1980-1984,Austria,7,4,305,both
+1980-1984,Bangladesh,1,5,771,both
+1980-1984,Belgium,7,4,211,both
+1980-1984,Brazil,19,9,140,both
+1980-1984,Bulgaria,2,1,355,both
+1980-1984,Canada,35,3,20,both
+1980-1984,Chile,2,9,155,both
+1980-1984,China,18,4,710,both
+1980-1984,Comoros,1,0,581,supplier_only
+1980-1984,Cuba,1,2,40,both
+1980-1984,Czechoslovakia,14,2,315,both
+1980-1984,Denmark,4,4,390,both
+1980-1984,East Germany (GDR),4,3,265,both
+1980-1984,Egypt,9,15,651,both
+1980-1984,Fiji,1,0,950,supplier_only
+1980-1984,Finland,1,7,375,both
+1980-1984,France,80,4,220,both
+1980-1984,Germany,56,9,260,both
+1980-1984,Hungary,2,2,310,both
+1980-1984,Iceland,1,0,395,supplier_only
+1980-1984,India,1,10,750,both
+1980-1984,Indonesia,1,13,850,both
+1980-1984,Iraq,2,20,645,both
+1980-1984,Israel,16,5,666,both
+1980-1984,Italy,50,5,325,both
+1980-1984,Japan,3,6,740,both
+1980-1984,Jordan,3,5,663,both
+1980-1984,Kenya,1,6,501,both
+1980-1984,Kuwait,3,7,690,both
+1980-1984,Libya,10,11,620,both
+1980-1984,Malaysia,1,10,820,both
+1980-1984,Netherlands,24,8,210,both
+1980-1984,New Zealand,2,3,920,both
+1980-1984,North Korea,7,2,731,both
+1980-1984,Norway,3,5,385,both
+1980-1984,Pakistan,1,8,770,both
+1980-1984,Peru,1,8,135,both
+1980-1984,Poland,6,2,290,both
+1980-1984,Portugal,2,4,235,both
+1980-1984,Romania,8,5,360,both
+1980-1984,Saudi Arabia,3,6,670,both
+1980-1984,Singapore,5,9,830,both
+1980-1984,South Africa,2,6,560,both
+1980-1984,South Korea,3,6,732,both
+1980-1984,Soviet Union,50,4,365,both
+1980-1984,Spain,20,9,230,both
+1980-1984,Sweden,23,5,380,both
+1980-1984,Switzerland,32,4,225,both
+1980-1984,Syria,2,8,652,both
+1980-1984,Turkiye,1,10,640,both
+1980-1984,United Arab Emirates,1,11,696,both
+1980-1984,United Kingdom,76,7,200,both
+1980-1984,United States,82,7,2,both
+1980-1984,Yugoslavia,6,8,345,both
+1985-1989,Argentina,1,8,160,both
+1985-1989,Australia,8,9,900,both
+1985-1989,Austria,7,5,305,both
+1985-1989,Belgium,2,1,211,both
+1985-1989,Brazil,17,8,140,both
+1985-1989,Bulgaria,2,3,355,both
+1985-1989,Canada,35,4,20,both
+1985-1989,Chad,1,2,483,both
+1985-1989,Chile,2,9,155,both
+1985-1989,China,22,7,710,both
+1985-1989,Czechoslovakia,13,2,315,both
+1985-1989,Denmark,5,6,390,both
+1985-1989,East Germany (GDR),3,2,265,both
+1985-1989,Egypt,5,10,651,both
+1985-1989,Ethiopia,2,6,530,both
+1985-1989,Finland,1,6,375,both
+1985-1989,France,74,4,220,both
+1985-1989,Germany,41,6,260,both
+1985-1989,India,1,14,750,both
+1985-1989,Indonesia,1,9,850,both
+1985-1989,Iraq,1,16,645,both
+1985-1989,Israel,13,1,666,both
+1985-1989,Italy,44,6,325,both
+1985-1989,Japan,5,5,740,both
+1985-1989,Jordan,5,9,663,both
+1985-1989,Libya,4,7,620,both
+1985-1989,Malaysia,1,9,820,both
+1985-1989,Netherlands,15,6,210,both
+1985-1989,New Zealand,2,6,920,both
+1985-1989,Nicaragua,1,2,93,both
+1985-1989,Nigeria,1,11,475,both
+1985-1989,North Korea,4,2,731,both
+1985-1989,North Yemen,1,2,678,both
+1985-1989,Norway,7,5,385,both
+1985-1989,Oman,1,8,698,both
+1985-1989,Pakistan,2,11,770,both
+1985-1989,Philippines,1,5,840,both
+1985-1989,Poland,6,3,290,both
+1985-1989,Portugal,3,4,235,both
+1985-1989,Romania,5,6,360,both
+1985-1989,Saudi Arabia,1,10,670,both
+1985-1989,Singapore,6,5,830,both
+1985-1989,South Africa,3,7,560,both
+1985-1989,South Korea,5,6,732,both
+1985-1989,South Yemen,1,2,680,both
+1985-1989,Soviet Union,42,4,365,both
+1985-1989,Spain,23,7,230,both
+1985-1989,Sudan,1,10,625,both
+1985-1989,Sweden,20,11,380,both
+1985-1989,Switzerland,29,5,225,both
+1985-1989,Taiwan,2,9,713,both
+1985-1989,United Arab Emirates,2,10,696,both
+1985-1989,United Kingdom,59,8,200,both
+1985-1989,United States,85,12,2,both
+1985-1989,Venezuela,1,8,101,both
+1985-1989,Viet Nam,1,1,816,both
+1985-1989,Yugoslavia,5,4,345,both
+1990-1994,Argentina,3,4,160,both
+1990-1994,Australia,8,7,900,both
+1990-1994,Austria,3,3,305,both
+1990-1994,Belarus,1,0,370,supplier_only
+1990-1994,Belgium,2,4,211,both
+1990-1994,Brazil,10,11,140,both
+1990-1994,Bulgaria,5,3,355,both
+1990-1994,Canada,27,8,20,both
+1990-1994,Chile,2,11,155,both
+1990-1994,China,23,9,710,both
+1990-1994,Czechia,6,0,316,supplier_only
+1990-1994,Czechoslovakia,8,2,315,both
+1990-1994,Denmark,6,8,390,both
+1990-1994,East Germany (GDR),1,2,265,both
+1990-1994,Egypt,8,12,651,both
+1990-1994,Finland,8,8,375,both
+1990-1994,France,58,7,220,both
+1990-1994,Germany,51,6,255;260,both
+1990-1994,Greece,2,9,350,both
+1990-1994,Hungary,2,4,310,both
+1990-1994,Iceland,1,0,395,supplier_only
+1990-1994,India,5,11,750,both
+1990-1994,Indonesia,1,6,850,both
+1990-1994,Israel,15,2,666,both
+1990-1994,Italy,31,5,325,both
+1990-1994,Japan,2,6,740,both
+1990-1994,Jordan,2,2,663,both
+1990-1994,Kenya,1,5,501,both
+1990-1994,Latvia,1,3,367,both
+1990-1994,Lebanon,1,2,660,both
+1990-1994,Libya,3,1,620,both
+1990-1994,Mexico,1,10,70,both
+1990-1994,Moldova,1,1,359,both
+1990-1994,Netherlands,22,6,210,both
+1990-1994,New Zealand,3,5,920,both
+1990-1994,Nicaragua,2,1,93,both
+1990-1994,Nigeria,1,6,475,both
+1990-1994,North Korea,2,3,731,both
+1990-1994,Norway,8,6,385,both
+1990-1994,Oman,1,7,698,both
+1990-1994,Pakistan,4,12,770,both
+1990-1994,Poland,9,5,290,both
+1990-1994,Portugal,1,7,235,both
+1990-1994,Qatar,1,3,694,both
+1990-1994,Romania,6,7,360,both
+1990-1994,Russia,34,1,365,both
+1990-1994,Saudi Arabia,1,8,670,both
+1990-1994,Singapore,5,12,830,both
+1990-1994,Slovakia,5,1,317,both
+1990-1994,South Africa,7,6,560,both
+1990-1994,South Korea,4,7,732,both
+1990-1994,Soviet Union,31,5,365,both
+1990-1994,Spain,21,7,230,both
+1990-1994,Sweden,17,10,380,both
+1990-1994,Switzerland,22,5,225,both
+1990-1994,Syria,1,7,652,both
+1990-1994,Taiwan,1,6,713,both
+1990-1994,Ukraine,10,0,369,supplier_only
+1990-1994,United Arab Emirates,1,12,696,both
+1990-1994,United Kingdom,51,4,200,both
+1990-1994,United States,75,14,2,both
+1990-1994,Yugoslavia,3,5,345,both
+1990-1994,Zambia,1,0,551,supplier_only
+1995-1999,Argentina,1,8,160,both
+1995-1999,Australia,5,7,900,both
+1995-1999,Austria,5,7,305,both
+1995-1999,Belarus,12,1,370,both
+1995-1999,Belgium,7,5,211,both
+1995-1999,Brazil,3,12,140,both
+1995-1999,Bulgaria,13,3,355,both
+1995-1999,Canada,18,8,20,both
+1995-1999,Chile,3,11,155,both
+1995-1999,China,21,8,710,both
+1995-1999,Cyprus,1,3,352,both
+1995-1999,Czechia,18,4,316,both
+1995-1999,DR Congo,1,6,490,both
+1995-1999,Denmark,4,9,390,both
+1995-1999,Egypt,2,8,651,both
+1995-1999,Eritrea,1,7,531,both
+1995-1999,Estonia,1,8,366,both
+1995-1999,Ethiopia,1,8,530,both
+1995-1999,Finland,5,8,375,both
+1995-1999,France,62,8,220,both
+1995-1999,Georgia,1,4,372,both
+1995-1999,Germany,48,4,255,both
+1995-1999,Greece,3,8,350,both
+1995-1999,Hungary,2,5,310,both
+1995-1999,India,1,12,750,both
+1995-1999,Indonesia,3,10,850,both
+1995-1999,Iran,1,7,630,both
+1995-1999,Israel,23,3,666,both
+1995-1999,Italy,33,5,325,both
+1995-1999,Japan,2,5,740,both
+1995-1999,Jordan,1,4,663,both
+1995-1999,Kazakhstan,7,3,705,both
+1995-1999,Kuwait,1,10,690,both
+1995-1999,Kyrgyzstan,2,0,703,supplier_only
+1995-1999,Libya,2,1,620,both
+1995-1999,Malaysia,2,12,820,both
+1995-1999,Moldova,1,1,359,both
+1995-1999,Netherlands,25,11,210,both
+1995-1999,New Zealand,1,4,920,both
+1995-1999,North Korea,5,3,731,both
+1995-1999,Norway,8,7,385,both
+1995-1999,Poland,12,4,290,both
+1995-1999,Qatar,1,7,694,both
+1995-1999,Romania,5,4,360,both
+1995-1999,Russia,50,1,365,both
+1995-1999,Serbia,1,3,345,both
+1995-1999,Seychelles,1,0,591,supplier_only
+1995-1999,Singapore,4,10,830,both
+1995-1999,Slovakia,10,2,317,both
+1995-1999,South Africa,19,4,560,both
+1995-1999,South Korea,3,8,732,both
+1995-1999,Spain,9,8,230,both
+1995-1999,Sri Lanka,1,7,780,both
+1995-1999,Sweden,21,6,380,both
+1995-1999,Switzerland,22,2,225,both
+1995-1999,Taiwan,2,3,713,both
+1995-1999,Turkiye,6,10,640,both
+1995-1999,Ukraine,33,0,369,supplier_only
+1995-1999,United Arab Emirates,3,11,696,both
+1995-1999,United Kingdom,41,6,200,both
+1995-1999,United States,81,13,2,both
+2000-2004,Angola,1,10,540,both
+2000-2004,Argentina,1,5,160,both
+2000-2004,Australia,7,9,900,both
+2000-2004,Austria,7,7,305,both
+2000-2004,Bahrain,1,3,692,both
+2000-2004,Belarus,12,0,370,supplier_only
+2000-2004,Belgium,5,6,211,both
+2000-2004,Bosnia-Herzegovina,1,0,346,supplier_only
+2000-2004,Brazil,3,10,140,both
+2000-2004,Bulgaria,9,2,355,both
+2000-2004,Canada,21,6,20,both
+2000-2004,Chile,2,10,155,both
+2000-2004,China,24,7,710,both
+2000-2004,Colombia,1,8,100,both
+2000-2004,Croatia,1,4,344,both
+2000-2004,Czechia,12,7,316,both
+2000-2004,Denmark,3,7,390,both
+2000-2004,Finland,7,6,375,both
+2000-2004,France,45,5,220,both
+2000-2004,Georgia,4,6,372,both
+2000-2004,Germany,48,7,255,both
+2000-2004,Greece,3,11,350,both
+2000-2004,Hungary,1,4,310,both
+2000-2004,India,5,16,750,both
+2000-2004,Indonesia,2,15,850,both
+2000-2004,Iran,1,6,630,both
+2000-2004,Israel,37,2,666,both
+2000-2004,Italy,38,7,325,both
+2000-2004,Jordan,1,9,663,both
+2000-2004,Kazakhstan,5,3,705,both
+2000-2004,Kyrgyzstan,2,2,703,both
+2000-2004,Lebanon,1,1,660,both
+2000-2004,Libya,4,0,620,supplier_only
+2000-2004,Lithuania,1,6,368,both
+2000-2004,Malawi,1,0,553,supplier_only
+2000-2004,Malta,1,2,338,both
+2000-2004,Moldova,4,0,359,supplier_only
+2000-2004,Netherlands,17,6,210,both
+2000-2004,New Zealand,1,3,920,both
+2000-2004,Nigeria,1,4,475,both
+2000-2004,North Korea,3,1,731,both
+2000-2004,Norway,8,7,385,both
+2000-2004,Pakistan,5,10,770,both
+2000-2004,Peru,2,5,135,both
+2000-2004,Poland,12,12,290,both
+2000-2004,Romania,2,7,360,both
+2000-2004,Russia,51,1,365,both
+2000-2004,Serbia,2,2,345,both
+2000-2004,Singapore,5,5,830,both
+2000-2004,Slovakia,7,2,317,both
+2000-2004,South Africa,19,2,560,both
+2000-2004,South Korea,4,10,732,both
+2000-2004,Spain,10,10,230,both
+2000-2004,Sweden,26,8,380,both
+2000-2004,Switzerland,14,6,225,both
+2000-2004,Taiwan,1,4,713,both
+2000-2004,Thailand,1,10,800,both
+2000-2004,Turkiye,7,11,640,both
+2000-2004,Ukraine,40,0,369,supplier_only
+2000-2004,United Arab Emirates,1,9,696,both
+2000-2004,United Kingdom,45,7,200,both
+2000-2004,United States,74,13,2,both
+2000-2004,Uruguay,1,4,165,both
+2000-2004,Uzbekistan,1,1,704,both
+2000-2004,Venezuela,1,9,101,both
+2000-2004,Zimbabwe,1,6,552,both
+2005-2009,Argentina,1,4,160,both
+2005-2009,Armenia,1,2,371,both
+2005-2009,Australia,8,10,900,both
+2005-2009,Austria,13,3,305,both
+2005-2009,Belarus,6,2,370,both
+2005-2009,Belgium,11,6,211,both
+2005-2009,Brazil,11,11,140,both
+2005-2009,Bulgaria,4,5,355,both
+2005-2009,Canada,30,10,20,both
+2005-2009,Chile,1,15,155,both
+2005-2009,China,36,6,710,both
+2005-2009,Costa Rica,2,0,94,supplier_only
+2005-2009,Czechia,13,8,316,both
+2005-2009,Denmark,4,6,390,both
+2005-2009,Finland,10,12,375,both
+2005-2009,France,43,7,220,both
+2005-2009,Germany,47,8,255,both
+2005-2009,Ghana,1,3,452,both
+2005-2009,Greece,1,11,350,both
+2005-2009,Hungary,1,4,310,both
+2005-2009,India,6,13,750,both
+2005-2009,Indonesia,2,14,850,both
+2005-2009,Iran,2,2,630,both
+2005-2009,Ireland,2,5,205,both
+2005-2009,Israel,49,3,666,both
+2005-2009,Italy,51,7,325,both
+2005-2009,Japan,1,6,740,both
+2005-2009,Jordan,3,12,663,both
+2005-2009,Kazakhstan,1,5,705,both
+2005-2009,Kyrgyzstan,2,1,703,both
+2005-2009,Libya,3,3,620,both
+2005-2009,Luxembourg,1,1,212,both
+2005-2009,Moldova,1,0,359,supplier_only
+2005-2009,Montenegro,1,0,341,supplier_only
+2005-2009,Netherlands,29,9,210,both
+2005-2009,New Zealand,1,4,920,both
+2005-2009,North Korea,2,1,731,both
+2005-2009,Norway,5,5,385,both
+2005-2009,Oman,1,5,698,both
+2005-2009,Pakistan,4,14,770,both
+2005-2009,Philippines,1,3,840,both
+2005-2009,Poland,7,10,290,both
+2005-2009,Portugal,3,7,235,both
+2005-2009,Qatar,1,3,694,both
+2005-2009,Romania,4,8,360,both
+2005-2009,Russia,55,2,365,both
+2005-2009,Saudi Arabia,1,11,670,both
+2005-2009,Serbia,2,0,345,supplier_only
+2005-2009,Singapore,3,7,830,both
+2005-2009,Slovakia,4,4,317,both
+2005-2009,South Africa,26,7,560,both
+2005-2009,South Korea,7,7,732,both
+2005-2009,Spain,23,11,230,both
+2005-2009,Sweden,23,6,380,both
+2005-2009,Switzerland,19,5,225,both
+2005-2009,Taiwan,1,3,713,both
+2005-2009,Thailand,1,12,800,both
+2005-2009,Turkiye,11,9,640,both
+2005-2009,Ukraine,33,0,369,supplier_only
+2005-2009,United Arab Emirates,6,13,696,both
+2005-2009,United Kingdom,31,12,200,both
+2005-2009,United States,76,16,2,both
+2005-2009,Uzbekistan,2,0,704,supplier_only
+2005-2009,Venezuela,3,9,101,both
+2005-2009,Viet Nam,1,6,816,both
+2010-2014,Albania,1,1,339,both
+2010-2014,Argentina,1,6,160,both
+2010-2014,Australia,9,9,900,both
+2010-2014,Austria,19,2,305,both
+2010-2014,Belarus,9,1,370,both
+2010-2014,Belgium,7,7,211,both
+2010-2014,Bosnia-Herzegovina,2,0,346,supplier_only
+2010-2014,Brazil,14,12,140,both
+2010-2014,Brunei,1,6,835,both
+2010-2014,Bulgaria,11,4,355,both
+2010-2014,Canada,39,6,20,both
+2010-2014,Chile,1,13,155,both
+2010-2014,China,42,7,710,both
+2010-2014,Colombia,1,11,100,both
+2010-2014,Czechia,10,6,316,both
+2010-2014,Denmark,11,6,390,both
+2010-2014,Ecuador,1,11,130,both
+2010-2014,Finland,13,10,375,both
+2010-2014,France,74,10,220,both
+2010-2014,Germany,55,7,255,both
+2010-2014,Hungary,1,3,310,both
+2010-2014,India,6,16,750,both
+2010-2014,Indonesia,1,18,850,both
+2010-2014,Iran,3,3,630,both
+2010-2014,Ireland,3,4,205,both
+2010-2014,Israel,42,4,666,both
+2010-2014,Italy,55,6,325,both
+2010-2014,Jordan,5,13,663,both
+2010-2014,Libya,3,7,620,both
+2010-2014,Malaysia,1,11,820,both
+2010-2014,Moldova,1,0,359,supplier_only
+2010-2014,Montenegro,2,0,341,supplier_only
+2010-2014,Netherlands,34,8,210,both
+2010-2014,New Zealand,1,7,920,both
+2010-2014,North Korea,1,1,731,both
+2010-2014,Norway,8,9,385,both
+2010-2014,Poland,8,14,290,both
+2010-2014,Portugal,2,9,235,both
+2010-2014,Romania,3,7,360,both
+2010-2014,Russia,58,6,365,both
+2010-2014,Saudi Arabia,2,15,670,both
+2010-2014,Serbia,6,2,345,both
+2010-2014,Singapore,4,9,830,both
+2010-2014,Slovakia,4,3,317,both
+2010-2014,South Africa,35,6,560,both
+2010-2014,South Korea,8,7,732,both
+2010-2014,Spain,32,10,230,both
+2010-2014,Sudan,1,6,625,both
+2010-2014,Sweden,26,5,380,both
+2010-2014,Switzerland,20,3,225,both
+2010-2014,Taiwan,1,3,713,both
+2010-2014,Turkiye,16,15,640,both
+2010-2014,Ukraine,39,1,369,both
+2010-2014,United Arab Emirates,11,17,696,both
+2010-2014,United Kingdom,36,9,200,both
+2010-2014,United States,86,18,2,both
+2010-2014,Uzbekistan,1,3,704,both
+2015-2019,Australia,14,11,900,both
+2015-2019,Austria,18,5,305,both
+2015-2019,Bahamas,1,2,31,both
+2015-2019,Belarus,10,3,370,both
+2015-2019,Belgium,7,6,211,both
+2015-2019,Brazil,11,13,140,both
+2015-2019,Brunei,1,1,835,both
+2015-2019,Bulgaria,9,2,355,both
+2015-2019,Canada,41,9,20,both
+2015-2019,Chile,1,8,155,both
+2015-2019,China,57,7,710,both
+2015-2019,Colombia,2,10,100,both
+2015-2019,Croatia,1,3,344,both
+2015-2019,Czechia,16,3,316,both
+2015-2019,Denmark,10,5,390,both
+2015-2019,Dominican Republic,1,1,42,both
+2015-2019,Ecuador,1,6,130,both
+2015-2019,Estonia,1,3,366,both
+2015-2019,Finland,10,8,375,both
+2015-2019,France,76,9,220,both
+2015-2019,Georgia,1,2,372,both
+2015-2019,Germany,55,11,255,both
+2015-2019,Greece,1,8,350,both
+2015-2019,India,8,15,750,both
+2015-2019,Indonesia,4,21,850,both
+2015-2019,Iran,3,2,630,both
+2015-2019,Ireland,1,6,205,both
+2015-2019,Israel,43,3,666,both
+2015-2019,Italy,50,6,325,both
+2015-2019,Japan,1,6,740,both
+2015-2019,Jordan,8,13,663,both
+2015-2019,Kyrgyzstan,1,1,703,both
+2015-2019,Lithuania,1,7,368,both
+2015-2019,Malaysia,1,17,820,both
+2015-2019,Malta,1,3,338,both
+2015-2019,Mexico,1,9,70,both
+2015-2019,Montenegro,1,3,341,both
+2015-2019,Netherlands,37,6,210,both
+2015-2019,New Zealand,3,3,920,both
+2015-2019,Norway,8,8,385,both
+2015-2019,Oman,1,14,698,both
+2015-2019,Pakistan,4,14,770,both
+2015-2019,Panama,1,0,95,supplier_only
+2015-2019,Poland,8,10,290,both
+2015-2019,Portugal,4,6,235,both
+2015-2019,Qatar,3,11,694,both
+2015-2019,Russia,49,6,365,both
+2015-2019,Saudi Arabia,2,23,670,both
+2015-2019,Serbia,7,4,345,both
+2015-2019,Singapore,2,10,830,both
+2015-2019,Slovakia,7,3,317,both
+2015-2019,Slovenia,2,0,349,supplier_only
+2015-2019,South Africa,27,1,560,both
+2015-2019,South Korea,17,6,732,both
+2015-2019,Spain,30,4,230,both
+2015-2019,Sweden,22,4,380,both
+2015-2019,Switzerland,26,2,225,both
+2015-2019,Taiwan,4,1,713,both
+2015-2019,Thailand,2,16,800,both
+2015-2019,Turkiye,23,9,640,both
+2015-2019,Uganda,1,8,500,both
+2015-2019,Ukraine,19,8,369,both
+2015-2019,United Arab Emirates,19,18,696,both
+2015-2019,United Kingdom,39,11,200,both
+2015-2019,United States,96,14,2,both
+2015-2019,Uzbekistan,1,7,704,both
+2015-2019,Viet Nam,1,11,816,both
+2020-2024,Australia,17,9,900,both
+2020-2024,Austria,13,3,305,both
+2020-2024,Azerbaijan,1,3,373,both
+2020-2024,Belarus,9,2,370,both
+2020-2024,Belgium,7,3,211,both
+2020-2024,Bosnia-Herzegovina,2,1,346,both
+2020-2024,Brazil,10,11,140,both
+2020-2024,Bulgaria,8,4,355,both
+2020-2024,Canada,38,10,20,both
+2020-2024,Chile,1,9,155,both
+2020-2024,China,46,4,710,both
+2020-2024,Colombia,1,4,100,both
+2020-2024,Croatia,1,2,344,both
+2020-2024,Cyprus,1,3,352,both
+2020-2024,Czechia,10,9,316,both
+2020-2024,Denmark,8,7,390,both
+2020-2024,Dominican Republic,1,3,42,both
+2020-2024,Egypt,3,9,651,both
+2020-2024,Estonia,1,8,366,both
+2020-2024,Finland,6,7,375,both
+2020-2024,France,66,9,220,both
+2020-2024,Germany,59,10,255,both
+2020-2024,Greece,1,7,350,both
+2020-2024,Hungary,2,10,310,both
+2020-2024,India,10,16,750,both
+2020-2024,Indonesia,1,20,850,both
+2020-2024,Iran,7,1,630,both
+2020-2024,Ireland,3,6,205,both
+2020-2024,Israel,44,3,666,both
+2020-2024,Italy,45,5,325,both
+2020-2024,Japan,2,5,740,both
+2020-2024,Jordan,6,7,663,both
+2020-2024,Kyrgyzstan,1,3,703,both
+2020-2024,Latvia,1,6,367,both
+2020-2024,Lithuania,2,6,368,both
+2020-2024,Malaysia,1,10,820,both
+2020-2024,Montenegro,1,1,341,both
+2020-2024,Morocco,1,10,600,both
+2020-2024,Netherlands,23,11,210,both
+2020-2024,New Zealand,4,7,920,both
+2020-2024,Nigeria,1,17,475,both
+2020-2024,North Korea,1,0,731,supplier_only
+2020-2024,North Macedonia,1,1,343,both
+2020-2024,Norway,17,8,385,both
+2020-2024,Pakistan,3,14,770,both
+2020-2024,Poland,9,10,290,both
+2020-2024,Portugal,2,5,235,both
+2020-2024,Qatar,5,10,694,both
+2020-2024,Romania,1,9,360,both
+2020-2024,Russia,33,4,365,both
+2020-2024,Saudi Arabia,1,16,670,both
+2020-2024,Serbia,3,12,345,both
+2020-2024,Singapore,3,6,830,both
+2020-2024,Slovakia,3,4,317,both
+2020-2024,Slovenia,1,2,349,both
+2020-2024,South Africa,26,1,560,both
+2020-2024,South Korea,24,5,732,both
+2020-2024,Spain,32,7,230,both
+2020-2024,Sweden,22,6,380,both
+2020-2024,Switzerland,13,2,225,both
+2020-2024,Taiwan,2,3,713,both
+2020-2024,Thailand,3,14,800,both
+2020-2024,Turkiye,48,10,640,both
+2020-2024,Ukraine,11,35,369,both
+2020-2024,United Arab Emirates,27,15,696,both
+2020-2024,United Kingdom,32,9,200,both
+2020-2024,United States,100,16,2,both
+1950-1954,Albania,0,1,339,recipient_only
+1950-1954,Argentina,0,2,160,recipient_only
+1950-1954,Austria,0,1,305,recipient_only
+1950-1954,Belgium,0,3,211,recipient_only
+1950-1954,Bolivia,0,1,145,recipient_only
+1950-1954,Brazil,0,2,140,recipient_only
+1950-1954,Bulgaria,0,2,355,recipient_only
+1950-1954,Cambodia,0,2,811,recipient_only
+1950-1954,Chile,0,3,155,recipient_only
+1950-1954,China,0,1,710,recipient_only
+1950-1954,Colombia,0,2,100,recipient_only
+1950-1954,Cuba,0,1,40,recipient_only
+1950-1954,Denmark,0,4,390,recipient_only
+1950-1954,Dominican Republic,0,3,42,recipient_only
+1950-1954,East Germany (GDR),0,2,265,recipient_only
+1950-1954,Ecuador,0,2,130,recipient_only
+1950-1954,Egypt,0,5,651,recipient_only
+1950-1954,El Salvador,0,1,92,recipient_only
+1950-1954,Ethiopia,0,4,530,recipient_only
+1950-1954,Greece,0,3,350,recipient_only
+1950-1954,Guatemala,0,1,90,recipient_only
+1950-1954,Haiti,0,1,41,recipient_only
+1950-1954,Honduras,0,1,91,recipient_only
+1950-1954,Hungary,0,1,310,recipient_only
+1950-1954,India,0,4,750,recipient_only
+1950-1954,Indonesia,0,3,850,recipient_only
+1950-1954,Iraq,0,1,645,recipient_only
+1950-1954,Ireland,0,3,205,recipient_only
+1950-1954,Jordan,0,1,663,recipient_only
+1950-1954,Kuwait,0,1,690,recipient_only
+1950-1954,Laos,0,1,812,recipient_only
+1950-1954,Lebanon,0,3,660,recipient_only
+1950-1954,Luxembourg,0,1,212,recipient_only
+1950-1954,Mongolia,0,1,712,recipient_only
+1950-1954,Myanmar,0,3,775,recipient_only
+1950-1954,New Zealand,0,2,920,recipient_only
+1950-1954,Nicaragua,0,1,93,recipient_only
+1950-1954,North Korea,0,1,731,recipient_only
+1950-1954,North Yemen,0,1,678,recipient_only
+1950-1954,Pakistan,0,2,770,recipient_only
+1950-1954,Paraguay,0,1,150,recipient_only
+1950-1954,Peru,0,3,135,recipient_only
+1950-1954,Philippines,0,1,840,recipient_only
+1950-1954,Poland,0,1,290,recipient_only
+1950-1954,Portugal,0,5,235,recipient_only
+1950-1954,Romania,0,2,360,recipient_only
+1950-1954,Saudi Arabia,0,2,670,recipient_only
+1950-1954,South Africa,0,2,560,recipient_only
+1950-1954,South Korea,0,3,732,recipient_only
+1950-1954,South Vietnam,0,3,817,recipient_only
+1950-1954,Spain,0,4,230,recipient_only
+1950-1954,Sri Lanka,0,1,780,recipient_only
+1950-1954,Switzerland,0,4,225,recipient_only
+1950-1954,Syria,0,5,652,recipient_only
+1950-1954,Taiwan,0,1,713,recipient_only
+1950-1954,Thailand,0,4,800,recipient_only
+1950-1954,Turkiye,0,2,640,recipient_only
+1950-1954,Uruguay,0,2,165,recipient_only
+1950-1954,Venezuela,0,4,101,recipient_only
+1950-1954,Viet Nam,0,1,816,recipient_only
+1950-1954,Yugoslavia,0,3,345,recipient_only
+1950-1954,Zimbabwe,0,1,552,recipient_only
+1955-1959,Afghanistan,0,1,700,recipient_only
+1955-1959,Albania,0,1,339,recipient_only
+1955-1959,Argentina,0,3,160,recipient_only
+1955-1959,Austria,0,6,305,recipient_only
+1955-1959,Bolivia,0,1,145,recipient_only
+1955-1959,Brazil,0,4,140,recipient_only
+1955-1959,Bulgaria,0,2,355,recipient_only
+1955-1959,Cambodia,0,2,811,recipient_only
+1955-1959,Chile,0,4,155,recipient_only
+1955-1959,Colombia,0,4,100,recipient_only
+1955-1959,Costa Rica,0,2,94,recipient_only
+1955-1959,Denmark,0,4,390,recipient_only
+1955-1959,Dominican Republic,0,3,42,recipient_only
+1955-1959,East Germany (GDR),0,2,265,recipient_only
+1955-1959,Ecuador,0,2,130,recipient_only
+1955-1959,El Salvador,0,1,92,recipient_only
+1955-1959,Ethiopia,0,2,530,recipient_only
+1955-1959,Ghana,0,2,452,recipient_only
+1955-1959,Greece,0,3,350,recipient_only
+1955-1959,Guinea,0,2,438,recipient_only
+1955-1959,Haiti,0,1,41,recipient_only
+1955-1959,Honduras,0,1,91,recipient_only
+1955-1959,Indonesia,0,9,850,recipient_only
+1955-1959,Iran,0,3,630,recipient_only
+1955-1959,Ireland,0,1,205,recipient_only
+1955-1959,Kuwait,0,1,690,recipient_only
+1955-1959,Laos,0,2,812,recipient_only
+1955-1959,Lebanon,0,4,660,recipient_only
+1955-1959,Liberia,0,1,450,recipient_only
+1955-1959,Libya,0,3,620,recipient_only
+1955-1959,Malaysia,0,1,820,recipient_only
+1955-1959,Mexico,0,1,70,recipient_only
+1955-1959,Mongolia,0,1,712,recipient_only
+1955-1959,Morocco,0,2,600,recipient_only
+1955-1959,Myanmar,0,7,775,recipient_only
+1955-1959,New Zealand,0,1,920,recipient_only
+1955-1959,Nigeria,0,1,475,recipient_only
+1955-1959,North Korea,0,2,731,recipient_only
+1955-1959,North Yemen,0,4,678,recipient_only
+1955-1959,Oman,0,1,698,recipient_only
+1955-1959,Pakistan,0,2,770,recipient_only
+1955-1959,Paraguay,0,1,150,recipient_only
+1955-1959,Peru,0,4,135,recipient_only
+1955-1959,Philippines,0,2,840,recipient_only
+1955-1959,Poland,0,2,290,recipient_only
+1955-1959,Portugal,0,5,235,recipient_only
+1955-1959,Singapore,0,1,830,recipient_only
+1955-1959,South Korea,0,1,732,recipient_only
+1955-1959,South Vietnam,0,2,817,recipient_only
+1955-1959,Spain,0,5,230,recipient_only
+1955-1959,Sri Lanka,0,2,780,recipient_only
+1955-1959,Sudan,0,2,625,recipient_only
+1955-1959,Syria,0,4,652,recipient_only
+1955-1959,Taiwan,0,2,713,recipient_only
+1955-1959,Thailand,0,1,800,recipient_only
+1955-1959,Tunisia,0,1,616,recipient_only
+1955-1959,Uruguay,0,4,165,recipient_only
+1955-1959,Venezuela,0,4,101,recipient_only
+1955-1959,Viet Nam,0,2,816,recipient_only
+1955-1959,Zimbabwe,0,1,552,recipient_only
+1960-1964,Afghanistan,0,1,700,recipient_only
+1960-1964,Albania,0,4,339,recipient_only
+1960-1964,Algeria,0,5,615,recipient_only
+1960-1964,Austria,0,6,305,recipient_only
+1960-1964,Benin,0,1,434,recipient_only
+1960-1964,Bolivia,0,2,145,recipient_only
+1960-1964,Bulgaria,0,3,355,recipient_only
+1960-1964,Burkina Faso,0,1,439,recipient_only
+1960-1964,Cambodia,0,3,811,recipient_only
+1960-1964,Cameroon,0,3,471,recipient_only
+1960-1964,Central African Republic,0,1,482,recipient_only
+1960-1964,Chad,0,1,483,recipient_only
+1960-1964,Chile,0,5,155,recipient_only
+1960-1964,Colombia,0,3,100,recipient_only
+1960-1964,Congo,0,1,484,recipient_only
+1960-1964,Costa Rica,0,1,94,recipient_only
+1960-1964,Cote d'Ivoire,0,1,437,recipient_only
+1960-1964,Cuba,0,2,40,recipient_only
+1960-1964,Cyprus,0,2,352,recipient_only
+1960-1964,DR Congo,0,7,490,recipient_only
+1960-1964,Dominican Republic,0,4,42,recipient_only
+1960-1964,Ecuador,0,1,130,recipient_only
+1960-1964,El Salvador,0,1,92,recipient_only
+1960-1964,Ethiopia,0,3,530,recipient_only
+1960-1964,Gabon,0,1,481,recipient_only
+1960-1964,Ghana,0,4,452,recipient_only
+1960-1964,Guatemala,0,1,90,recipient_only
+1960-1964,Guinea,0,4,438,recipient_only
+1960-1964,Haiti,0,1,41,recipient_only
+1960-1964,Honduras,0,1,91,recipient_only
+1960-1964,Hungary,0,2,310,recipient_only
+1960-1964,Iceland,0,1,395,recipient_only
+1960-1964,India,0,6,750,recipient_only
+1960-1964,Ireland,0,2,205,recipient_only
+1960-1964,Jamaica,0,2,51,recipient_only
+1960-1964,Jordan,0,2,663,recipient_only
+1960-1964,Kenya,0,2,501,recipient_only
+1960-1964,Kuwait,0,1,690,recipient_only
+1960-1964,Laos,0,3,812,recipient_only
+1960-1964,Lebanon,0,2,660,recipient_only
+1960-1964,Liberia,0,1,450,recipient_only
+1960-1964,Libya,0,3,620,recipient_only
+1960-1964,Madagascar,0,1,580,recipient_only
+1960-1964,Malawi,0,1,553,recipient_only
+1960-1964,Malaysia,0,3,820,recipient_only
+1960-1964,Mali,0,3,432,recipient_only
+1960-1964,Mauritania,0,1,435,recipient_only
+1960-1964,Mexico,0,4,70,recipient_only
+1960-1964,Mongolia,0,1,712,recipient_only
+1960-1964,Myanmar,0,6,775,recipient_only
+1960-1964,New Zealand,0,3,920,recipient_only
+1960-1964,Nicaragua,0,1,93,recipient_only
+1960-1964,Niger,0,1,436,recipient_only
+1960-1964,Nigeria,0,2,475,recipient_only
+1960-1964,North Korea,0,2,731,recipient_only
+1960-1964,North Yemen,0,2,678,recipient_only
+1960-1964,Oman,0,1,698,recipient_only
+1960-1964,Pakistan,0,3,770,recipient_only
+1960-1964,Panama,0,1,95,recipient_only
+1960-1964,Paraguay,0,3,150,recipient_only
+1960-1964,Peru,0,3,135,recipient_only
+1960-1964,Philippines,0,1,840,recipient_only
+1960-1964,Portugal,0,6,235,recipient_only
+1960-1964,Romania,0,2,360,recipient_only
+1960-1964,Rwanda,0,2,517,recipient_only
+1960-1964,Saudi Arabia,0,2,670,recipient_only
+1960-1964,Senegal,0,2,433,recipient_only
+1960-1964,Somalia,0,4,520,recipient_only
+1960-1964,South Korea,0,1,732,recipient_only
+1960-1964,South Vietnam,0,1,817,recipient_only
+1960-1964,Sri Lanka,0,2,780,recipient_only
+1960-1964,Sudan,0,4,625,recipient_only
+1960-1964,Syria,0,1,652,recipient_only
+1960-1964,Taiwan,0,1,713,recipient_only
+1960-1964,Tanzania,0,1,510,recipient_only
+1960-1964,Thailand,0,2,800,recipient_only
+1960-1964,Togo,0,1,461,recipient_only
+1960-1964,Tunisia,0,3,616,recipient_only
+1960-1964,Turkiye,0,5,640,recipient_only
+1960-1964,Uganda,0,2,500,recipient_only
+1960-1964,Venezuela,0,3,101,recipient_only
+1960-1964,Viet Nam,0,3,816,recipient_only
+1960-1964,Zambia,0,2,551,recipient_only
+1965-1969,Afghanistan,0,1,700,recipient_only
+1965-1969,Albania,0,1,339,recipient_only
+1965-1969,Benin,0,1,434,recipient_only
+1965-1969,Bhutan,0,1,760,recipient_only
+1965-1969,Bolivia,0,2,145,recipient_only
+1965-1969,Brunei,0,2,835,recipient_only
+1965-1969,Bulgaria,0,2,355,recipient_only
+1965-1969,Burkina Faso,0,2,439,recipient_only
+1965-1969,Burundi,0,2,516,recipient_only
+1965-1969,Cambodia,0,5,811,recipient_only
+1965-1969,Cameroon,0,2,471,recipient_only
+1965-1969,Central African Republic,0,1,482,recipient_only
+1965-1969,Chad,0,1,483,recipient_only
+1965-1969,Chile,0,7,155,recipient_only
+1965-1969,Colombia,0,2,100,recipient_only
+1965-1969,Congo,0,3,484,recipient_only
+1965-1969,Cote d'Ivoire,0,1,437,recipient_only
+1965-1969,Cuba,0,2,40,recipient_only
+1965-1969,Cyprus,0,2,352,recipient_only
+1965-1969,DR Congo,0,6,490,recipient_only
+1965-1969,Dominican Republic,0,2,42,recipient_only
+1965-1969,Ecuador,0,1,130,recipient_only
+1965-1969,El Salvador,0,1,92,recipient_only
+1965-1969,Ethiopia,0,5,530,recipient_only
+1965-1969,Gabon,0,2,481,recipient_only
+1965-1969,Ghana,0,3,452,recipient_only
+1965-1969,Guatemala,0,1,90,recipient_only
+1965-1969,Guinea,0,1,438,recipient_only
+1965-1969,Guyana,0,1,110,recipient_only
+1965-1969,Haiti,0,2,41,recipient_only
+1965-1969,Honduras,0,4,91,recipient_only
+1965-1969,Iceland,0,2,395,recipient_only
+1965-1969,Indonesia,0,6,850,recipient_only
+1965-1969,Iraq,0,4,645,recipient_only
+1965-1969,Jamaica,0,1,51,recipient_only
+1965-1969,Jordan,0,7,663,recipient_only
+1965-1969,Kenya,0,4,501,recipient_only
+1965-1969,Laos,0,2,812,recipient_only
+1965-1969,Liberia,0,2,450,recipient_only
+1965-1969,Libya,0,3,620,recipient_only
+1965-1969,Madagascar,0,2,580,recipient_only
+1965-1969,Malaysia,0,6,820,recipient_only
+1965-1969,Mali,0,3,432,recipient_only
+1965-1969,Mauritania,0,1,435,recipient_only
+1965-1969,Mauritius,0,1,590,recipient_only
+1965-1969,Mexico,0,3,70,recipient_only
+1965-1969,Mongolia,0,1,712,recipient_only
+1965-1969,Myanmar,0,5,775,recipient_only
+1965-1969,Nepal,0,1,790,recipient_only
+1965-1969,Nicaragua,0,1,93,recipient_only
+1965-1969,Niger,0,2,436,recipient_only
+1965-1969,Nigeria,0,12,475,recipient_only
+1965-1969,North Korea,0,2,731,recipient_only
+1965-1969,North Yemen,0,2,678,recipient_only
+1965-1969,Oman,0,2,698,recipient_only
+1965-1969,Panama,0,1,95,recipient_only
+1965-1969,Paraguay,0,2,150,recipient_only
+1965-1969,Peru,0,5,135,recipient_only
+1965-1969,Philippines,0,2,840,recipient_only
+1965-1969,Portugal,0,5,235,recipient_only
+1965-1969,Qatar,0,1,694,recipient_only
+1965-1969,Romania,0,2,360,recipient_only
+1965-1969,Rwanda,0,1,517,recipient_only
+1965-1969,Singapore,0,5,830,recipient_only
+1965-1969,Somalia,0,3,520,recipient_only
+1965-1969,South Korea,0,3,732,recipient_only
+1965-1969,South Vietnam,0,1,817,recipient_only
+1965-1969,South Yemen,0,3,680,recipient_only
+1965-1969,Sri Lanka,0,1,780,recipient_only
+1965-1969,Syria,0,5,652,recipient_only
+1965-1969,Tanzania,0,3,510,recipient_only
+1965-1969,Thailand,0,3,800,recipient_only
+1965-1969,Togo,0,1,461,recipient_only
+1965-1969,Trinidad and Tobago,0,2,52,recipient_only
+1965-1969,Tunisia,0,5,616,recipient_only
+1965-1969,Turkiye,0,6,640,recipient_only
+1965-1969,United Arab Emirates,0,3,696,recipient_only
+1965-1969,Uruguay,0,1,165,recipient_only
+1965-1969,Viet Nam,0,4,816,recipient_only
+1965-1969,Zambia,0,3,551,recipient_only
+1965-1969,Zimbabwe,0,3,552,recipient_only
+1970-1974,Afghanistan,0,1,700,recipient_only
+1970-1974,Albania,0,1,339,recipient_only
+1970-1974,Algeria,0,2,615,recipient_only
+1970-1974,Angola,0,1,540,recipient_only
+1970-1974,Austria,0,5,305,recipient_only
+1970-1974,Bahrain,0,2,692,recipient_only
+1970-1974,Bangladesh,0,4,771,recipient_only
+1970-1974,Benin,0,4,434,recipient_only
+1970-1974,Bolivia,0,3,145,recipient_only
+1970-1974,Brunei,0,3,835,recipient_only
+1970-1974,Bulgaria,0,3,355,recipient_only
+1970-1974,Burkina Faso,0,2,439,recipient_only
+1970-1974,Burundi,0,1,516,recipient_only
+1970-1974,Cambodia,0,2,811,recipient_only
+1970-1974,Cameroon,0,3,471,recipient_only
+1970-1974,Central African Republic,0,2,482,recipient_only
+1970-1974,Chad,0,1,483,recipient_only
+1970-1974,Chile,0,7,155,recipient_only
+1970-1974,Colombia,0,3,100,recipient_only
+1970-1974,Congo,0,3,484,recipient_only
+1970-1974,Costa Rica,0,1,94,recipient_only
+1970-1974,Cuba,0,1,40,recipient_only
+1970-1974,Cyprus,0,2,352,recipient_only
+1970-1974,DR Congo,0,7,490,recipient_only
+1970-1974,Denmark,0,5,390,recipient_only
+1970-1974,Dominican Republic,0,1,42,recipient_only
+1970-1974,Ecuador,0,6,130,recipient_only
+1970-1974,El Salvador,0,4,92,recipient_only
+1970-1974,Ethiopia,0,7,530,recipient_only
+1970-1974,Ghana,0,5,452,recipient_only
+1970-1974,Greece,0,5,350,recipient_only
+1970-1974,Guatemala,0,2,90,recipient_only
+1970-1974,Guinea,0,3,438,recipient_only
+1970-1974,Guinea-Bissau,0,2,404,recipient_only
+1970-1974,Guyana,0,2,110,recipient_only
+1970-1974,Haiti,0,1,41,recipient_only
+1970-1974,Honduras,0,1,91,recipient_only
+1970-1974,Iraq,0,3,645,recipient_only
+1970-1974,Ireland,0,4,205,recipient_only
+1970-1974,Jamaica,0,2,51,recipient_only
+1970-1974,Kenya,0,5,501,recipient_only
+1970-1974,Kuwait,0,4,690,recipient_only
+1970-1974,Laos,0,4,812,recipient_only
+1970-1974,Lebanon,0,5,660,recipient_only
+1970-1974,Liberia,0,1,450,recipient_only
+1970-1974,Luxembourg,0,1,212,recipient_only
+1970-1974,Madagascar,0,3,580,recipient_only
+1970-1974,Malawi,0,1,553,recipient_only
+1970-1974,Mali,0,1,432,recipient_only
+1970-1974,Malta,0,2,338,recipient_only
+1970-1974,Mauritania,0,4,435,recipient_only
+1970-1974,Mauritius,0,2,590,recipient_only
+1970-1974,Mexico,0,5,70,recipient_only
+1970-1974,Mongolia,0,1,712,recipient_only
+1970-1974,Morocco,0,6,600,recipient_only
+1970-1974,Myanmar,0,3,775,recipient_only
+1970-1974,Nepal,0,5,790,recipient_only
+1970-1974,Nicaragua,0,2,93,recipient_only
+1970-1974,Nigeria,0,6,475,recipient_only
+1970-1974,North Yemen,0,2,678,recipient_only
+1970-1974,Oman,0,9,698,recipient_only
+1970-1974,Panama,0,3,95,recipient_only
+1970-1974,Paraguay,0,4,150,recipient_only
+1970-1974,Peru,0,11,135,recipient_only
+1970-1974,Philippines,0,4,840,recipient_only
+1970-1974,Qatar,0,1,694,recipient_only
+1970-1974,Rwanda,0,4,517,recipient_only
+1970-1974,Senegal,0,1,433,recipient_only
+1970-1974,Sierra Leone,0,3,451,recipient_only
+1970-1974,Somalia,0,2,520,recipient_only
+1970-1974,South Yemen,0,1,680,recipient_only
+1970-1974,Sri Lanka,0,4,780,recipient_only
+1970-1974,Sudan,0,3,625,recipient_only
+1970-1974,Tanzania,0,5,510,recipient_only
+1970-1974,Thailand,0,7,800,recipient_only
+1970-1974,Togo,0,2,461,recipient_only
+1970-1974,Trinidad and Tobago,0,2,52,recipient_only
+1970-1974,Tunisia,0,3,616,recipient_only
+1970-1974,Turkiye,0,7,640,recipient_only
+1970-1974,Uganda,0,4,500,recipient_only
+1970-1974,Uruguay,0,2,165,recipient_only
+1970-1974,Venezuela,0,5,101,recipient_only
+1970-1974,Viet Nam,0,3,816,recipient_only
+1970-1974,Zambia,0,5,551,recipient_only
+1970-1974,Zimbabwe,0,1,552,recipient_only
+1975-1979,Afghanistan,0,2,700,recipient_only
+1975-1979,Albania,0,1,339,recipient_only
+1975-1979,Algeria,0,6,615,recipient_only
+1975-1979,Bahamas,0,1,31,recipient_only
+1975-1979,Bahrain,0,2,692,recipient_only
+1975-1979,Bangladesh,0,7,771,recipient_only
+1975-1979,Benin,0,2,434,recipient_only
+1975-1979,Bolivia,0,8,145,recipient_only
+1975-1979,Botswana,0,2,571,recipient_only
+1975-1979,Brunei,0,4,835,recipient_only
+1975-1979,Bulgaria,0,1,355,recipient_only
+1975-1979,Burkina Faso,0,2,439,recipient_only
+1975-1979,Cabo Verde,0,1,402,recipient_only
+1975-1979,Cambodia,0,2,811,recipient_only
+1975-1979,Cameroon,0,4,471,recipient_only
+1975-1979,Central African Republic,0,1,482,recipient_only
+1975-1979,Chad,0,2,483,recipient_only
+1975-1979,Colombia,0,3,100,recipient_only
+1975-1979,Comoros,0,1,581,recipient_only
+1975-1979,Congo,0,5,484,recipient_only
+1975-1979,Costa Rica,0,2,94,recipient_only
+1975-1979,Cote d'Ivoire,0,3,437,recipient_only
+1975-1979,Djibouti,0,1,522,recipient_only
+1975-1979,Dominican Republic,0,1,42,recipient_only
+1975-1979,Ecuador,0,8,130,recipient_only
+1975-1979,El Salvador,0,5,92,recipient_only
+1975-1979,Equatorial Guinea,0,1,411,recipient_only
+1975-1979,Ethiopia,0,8,530,recipient_only
+1975-1979,Fiji,0,1,950,recipient_only
+1975-1979,Gabon,0,4,481,recipient_only
+1975-1979,Greece,0,7,350,recipient_only
+1975-1979,Guatemala,0,4,90,recipient_only
+1975-1979,Guinea,0,4,438,recipient_only
+1975-1979,Guinea-Bissau,0,2,404,recipient_only
+1975-1979,Haiti,0,1,41,recipient_only
+1975-1979,Honduras,0,4,91,recipient_only
+1975-1979,Iceland,0,2,395,recipient_only
+1975-1979,Iraq,0,9,645,recipient_only
+1975-1979,Ireland,0,4,205,recipient_only
+1975-1979,Jamaica,0,3,51,recipient_only
+1975-1979,Kenya,0,7,501,recipient_only
+1975-1979,Laos,0,2,812,recipient_only
+1975-1979,Lebanon,0,3,660,recipient_only
+1975-1979,Lesotho,0,2,570,recipient_only
+1975-1979,Liberia,0,1,450,recipient_only
+1975-1979,Madagascar,0,3,580,recipient_only
+1975-1979,Malawi,0,2,553,recipient_only
+1975-1979,Malaysia,0,7,820,recipient_only
+1975-1979,Mali,0,1,432,recipient_only
+1975-1979,Malta,0,1,338,recipient_only
+1975-1979,Mauritania,0,4,435,recipient_only
+1975-1979,Mauritius,0,1,590,recipient_only
+1975-1979,Mexico,0,6,70,recipient_only
+1975-1979,Mongolia,0,2,712,recipient_only
+1975-1979,Myanmar,0,5,775,recipient_only
+1975-1979,Nepal,0,2,790,recipient_only
+1975-1979,Nicaragua,0,2,93,recipient_only
+1975-1979,Niger,0,2,436,recipient_only
+1975-1979,Nigeria,0,5,475,recipient_only
+1975-1979,North Yemen,0,4,678,recipient_only
+1975-1979,Pakistan,0,8,770,recipient_only
+1975-1979,Papua New Guinea,0,1,910,recipient_only
+1975-1979,Paraguay,0,4,150,recipient_only
+1975-1979,Peru,0,9,135,recipient_only
+1975-1979,Philippines,0,8,840,recipient_only
+1975-1979,Qatar,0,3,694,recipient_only
+1975-1979,Rwanda,0,2,517,recipient_only
+1975-1979,Seychelles,0,3,591,recipient_only
+1975-1979,Sierra Leone,0,2,451,recipient_only
+1975-1979,Somalia,0,5,520,recipient_only
+1975-1979,Sri Lanka,0,4,780,recipient_only
+1975-1979,Sudan,0,6,625,recipient_only
+1975-1979,Suriname,0,1,115,recipient_only
+1975-1979,Syria,0,5,652,recipient_only
+1975-1979,Tanzania,0,6,510,recipient_only
+1975-1979,Thailand,0,8,800,recipient_only
+1975-1979,Togo,0,5,461,recipient_only
+1975-1979,Tunisia,0,6,616,recipient_only
+1975-1979,Turkiye,0,8,640,recipient_only
+1975-1979,Uganda,0,3,500,recipient_only
+1975-1979,United Arab Emirates,0,6,696,recipient_only
+1975-1979,Uruguay,0,6,165,recipient_only
+1975-1979,Viet Nam,0,2,816,recipient_only
+1975-1979,Zambia,0,6,551,recipient_only
+1975-1979,Zimbabwe,0,7,552,recipient_only
+1975-1979,eSwatini,0,1,572,recipient_only
+1980-1984,Afghanistan,0,2,700,recipient_only
+1980-1984,Bahrain,0,6,692,recipient_only
+1980-1984,Barbados,0,2,53,recipient_only
+1980-1984,Belize,0,1,80,recipient_only
+1980-1984,Benin,0,2,434,recipient_only
+1980-1984,Bolivia,0,8,145,recipient_only
+1980-1984,Botswana,0,2,571,recipient_only
+1980-1984,Brunei,0,4,835,recipient_only
+1980-1984,Burkina Faso,0,3,439,recipient_only
+1980-1984,Burundi,0,5,516,recipient_only
+1980-1984,Cabo Verde,0,1,402,recipient_only
+1980-1984,Cambodia,0,1,811,recipient_only
+1980-1984,Cameroon,0,7,471,recipient_only
+1980-1984,Central African Republic,0,3,482,recipient_only
+1980-1984,Chad,0,4,483,recipient_only
+1980-1984,Colombia,0,7,100,recipient_only
+1980-1984,Congo,0,5,484,recipient_only
+1980-1984,Costa Rica,0,2,94,recipient_only
+1980-1984,Cote d'Ivoire,0,1,437,recipient_only
+1980-1984,Cyprus,0,5,352,recipient_only
+1980-1984,DR Congo,0,4,490,recipient_only
+1980-1984,Djibouti,0,2,522,recipient_only
+1980-1984,Dominican Republic,0,2,42,recipient_only
+1980-1984,Ecuador,0,9,130,recipient_only
+1980-1984,El Salvador,0,3,92,recipient_only
+1980-1984,Equatorial Guinea,0,2,411,recipient_only
+1980-1984,Ethiopia,0,4,530,recipient_only
+1980-1984,Gabon,0,5,481,recipient_only
+1980-1984,Gambia,0,2,420,recipient_only
+1980-1984,Ghana,0,4,452,recipient_only
+1980-1984,Greece,0,11,350,recipient_only
+1980-1984,Grenada,0,1,55,recipient_only
+1980-1984,Guatemala,0,5,90,recipient_only
+1980-1984,Guinea,0,1,438,recipient_only
+1980-1984,Guinea-Bissau,0,4,404,recipient_only
+1980-1984,Guyana,0,5,110,recipient_only
+1980-1984,Haiti,0,5,41,recipient_only
+1980-1984,Honduras,0,5,91,recipient_only
+1980-1984,Iran,0,13,630,recipient_only
+1980-1984,Ireland,0,5,205,recipient_only
+1980-1984,Jamaica,0,1,51,recipient_only
+1980-1984,Laos,0,1,812,recipient_only
+1980-1984,Lebanon,0,6,660,recipient_only
+1980-1984,Lesotho,0,2,570,recipient_only
+1980-1984,Liberia,0,1,450,recipient_only
+1980-1984,Luxembourg,0,1,212,recipient_only
+1980-1984,Madagascar,0,1,580,recipient_only
+1980-1984,Malawi,0,3,553,recipient_only
+1980-1984,Mali,0,2,432,recipient_only
+1980-1984,Malta,0,1,338,recipient_only
+1980-1984,Mauritania,0,4,435,recipient_only
+1980-1984,Mexico,0,7,70,recipient_only
+1980-1984,Mongolia,0,1,712,recipient_only
+1980-1984,Morocco,0,12,600,recipient_only
+1980-1984,Mozambique,0,2,541,recipient_only
+1980-1984,Myanmar,0,4,775,recipient_only
+1980-1984,Nepal,0,1,790,recipient_only
+1980-1984,Nicaragua,0,4,93,recipient_only
+1980-1984,Niger,0,2,436,recipient_only
+1980-1984,Nigeria,0,11,475,recipient_only
+1980-1984,North Yemen,0,3,678,recipient_only
+1980-1984,Oman,0,10,698,recipient_only
+1980-1984,Panama,0,4,95,recipient_only
+1980-1984,Papua New Guinea,0,1,910,recipient_only
+1980-1984,Paraguay,0,6,150,recipient_only
+1980-1984,Philippines,0,8,840,recipient_only
+1980-1984,Qatar,0,2,694,recipient_only
+1980-1984,Rwanda,0,1,517,recipient_only
+1980-1984,Senegal,0,3,433,recipient_only
+1980-1984,Seychelles,0,6,591,recipient_only
+1980-1984,Sierra Leone,0,3,451,recipient_only
+1980-1984,Somalia,0,6,520,recipient_only
+1980-1984,South Yemen,0,1,680,recipient_only
+1980-1984,Sri Lanka,0,4,780,recipient_only
+1980-1984,Sudan,0,9,625,recipient_only
+1980-1984,Suriname,0,2,115,recipient_only
+1980-1984,Taiwan,0,4,713,recipient_only
+1980-1984,Tanzania,0,6,510,recipient_only
+1980-1984,Thailand,0,12,800,recipient_only
+1980-1984,Togo,0,3,461,recipient_only
+1980-1984,Trinidad and Tobago,0,2,52,recipient_only
+1980-1984,Tunisia,0,5,616,recipient_only
+1980-1984,Uganda,0,2,500,recipient_only
+1980-1984,Uruguay,0,9,165,recipient_only
+1980-1984,Venezuela,0,11,101,recipient_only
+1980-1984,Viet Nam,0,2,816,recipient_only
+1980-1984,Zambia,0,4,551,recipient_only
+1980-1984,Zimbabwe,0,7,552,recipient_only
+1985-1989,Afghanistan,0,1,700,recipient_only
+1985-1989,Algeria,0,6,615,recipient_only
+1985-1989,Angola,0,9,540,recipient_only
+1985-1989,Bahamas,0,1,31,recipient_only
+1985-1989,Bahrain,0,6,692,recipient_only
+1985-1989,Bangladesh,0,6,771,recipient_only
+1985-1989,Benin,0,2,434,recipient_only
+1985-1989,Bolivia,0,5,145,recipient_only
+1985-1989,Botswana,0,4,571,recipient_only
+1985-1989,Brunei,0,1,835,recipient_only
+1985-1989,Burkina Faso,0,4,439,recipient_only
+1985-1989,Cambodia,0,3,811,recipient_only
+1985-1989,Cameroon,0,4,471,recipient_only
+1985-1989,Central African Republic,0,2,482,recipient_only
+1985-1989,Colombia,0,4,100,recipient_only
+1985-1989,Comoros,0,1,581,recipient_only
+1985-1989,Congo,0,2,484,recipient_only
+1985-1989,Costa Rica,0,1,94,recipient_only
+1985-1989,Cote d'Ivoire,0,1,437,recipient_only
+1985-1989,Cuba,0,1,40,recipient_only
+1985-1989,Cyprus,0,6,352,recipient_only
+1985-1989,DR Congo,0,4,490,recipient_only
+1985-1989,Djibouti,0,2,522,recipient_only
+1985-1989,Dominican Republic,0,3,42,recipient_only
+1985-1989,Ecuador,0,7,130,recipient_only
+1985-1989,El Salvador,0,1,92,recipient_only
+1985-1989,Gabon,0,2,481,recipient_only
+1985-1989,Gambia,0,1,420,recipient_only
+1985-1989,Ghana,0,4,452,recipient_only
+1985-1989,Greece,0,9,350,recipient_only
+1985-1989,Guatemala,0,3,90,recipient_only
+1985-1989,Guinea,0,1,438,recipient_only
+1985-1989,Guinea-Bissau,0,1,404,recipient_only
+1985-1989,Guyana,0,2,110,recipient_only
+1985-1989,Haiti,0,2,41,recipient_only
+1985-1989,Honduras,0,4,91,recipient_only
+1985-1989,Hungary,0,1,310,recipient_only
+1985-1989,Iran,0,16,630,recipient_only
+1985-1989,Ireland,0,4,205,recipient_only
+1985-1989,Jamaica,0,1,51,recipient_only
+1985-1989,Kenya,0,5,501,recipient_only
+1985-1989,Kuwait,0,8,690,recipient_only
+1985-1989,Laos,0,2,812,recipient_only
+1985-1989,Lebanon,0,2,660,recipient_only
+1985-1989,Lesotho,0,3,570,recipient_only
+1985-1989,Liberia,0,3,450,recipient_only
+1985-1989,Madagascar,0,2,580,recipient_only
+1985-1989,Malawi,0,3,553,recipient_only
+1985-1989,Mali,0,3,432,recipient_only
+1985-1989,Mauritania,0,2,435,recipient_only
+1985-1989,Mexico,0,8,70,recipient_only
+1985-1989,Mongolia,0,1,712,recipient_only
+1985-1989,Morocco,0,5,600,recipient_only
+1985-1989,Mozambique,0,1,541,recipient_only
+1985-1989,Myanmar,0,3,775,recipient_only
+1985-1989,Nepal,0,3,790,recipient_only
+1985-1989,Niger,0,2,436,recipient_only
+1985-1989,Panama,0,3,95,recipient_only
+1985-1989,Papua New Guinea,0,2,910,recipient_only
+1985-1989,Paraguay,0,2,150,recipient_only
+1985-1989,Peru,0,10,135,recipient_only
+1985-1989,Qatar,0,2,694,recipient_only
+1985-1989,Rwanda,0,1,517,recipient_only
+1985-1989,Saint Kitts and Nevis,0,1,60,recipient_only
+1985-1989,Saint Vincent,0,1,57,recipient_only
+1985-1989,Senegal,0,2,433,recipient_only
+1985-1989,Seychelles,0,2,591,recipient_only
+1985-1989,Sierra Leone,0,1,451,recipient_only
+1985-1989,Solomon Islands,0,1,940,recipient_only
+1985-1989,Somalia,0,1,520,recipient_only
+1985-1989,Sri Lanka,0,7,780,recipient_only
+1985-1989,Suriname,0,4,115,recipient_only
+1985-1989,Syria,0,4,652,recipient_only
+1985-1989,Tanzania,0,3,510,recipient_only
+1985-1989,Thailand,0,13,800,recipient_only
+1985-1989,Togo,0,3,461,recipient_only
+1985-1989,Tonga,0,2,955,recipient_only
+1985-1989,Trinidad and Tobago,0,1,52,recipient_only
+1985-1989,Tunisia,0,3,616,recipient_only
+1985-1989,Turkiye,0,10,640,recipient_only
+1985-1989,Uganda,0,4,500,recipient_only
+1985-1989,Uruguay,0,3,165,recipient_only
+1985-1989,Vanuatu,0,1,935,recipient_only
+1985-1989,Zimbabwe,0,6,552,recipient_only
+1990-1994,Afghanistan,0,1,700,recipient_only
+1990-1994,Algeria,0,8,615,recipient_only
+1990-1994,Angola,0,12,540,recipient_only
+1990-1994,Armenia,0,1,371,recipient_only
+1990-1994,Azerbaijan,0,1,373,recipient_only
+1990-1994,Bahamas,0,1,31,recipient_only
+1990-1994,Bahrain,0,3,692,recipient_only
+1990-1994,Bangladesh,0,7,771,recipient_only
+1990-1994,Bolivia,0,4,145,recipient_only
+1990-1994,Bosnia-Herzegovina,0,1,346,recipient_only
+1990-1994,Botswana,0,7,571,recipient_only
+1990-1994,Brunei,0,1,835,recipient_only
+1990-1994,Burkina Faso,0,2,439,recipient_only
+1990-1994,Cabo Verde,0,1,402,recipient_only
+1990-1994,Cambodia,0,7,811,recipient_only
+1990-1994,Cameroon,0,3,471,recipient_only
+1990-1994,Central African Republic,0,1,482,recipient_only
+1990-1994,Chad,0,1,483,recipient_only
+1990-1994,Colombia,0,6,100,recipient_only
+1990-1994,Congo,0,1,484,recipient_only
+1990-1994,Costa Rica,0,1,94,recipient_only
+1990-1994,Cote d'Ivoire,0,1,437,recipient_only
+1990-1994,Croatia,0,2,344,recipient_only
+1990-1994,Cuba,0,1,40,recipient_only
+1990-1994,Cyprus,0,7,352,recipient_only
+1990-1994,DR Congo,0,1,490,recipient_only
+1990-1994,Djibouti,0,3,522,recipient_only
+1990-1994,Ecuador,0,5,130,recipient_only
+1990-1994,El Salvador,0,2,92,recipient_only
+1990-1994,Eritrea,0,4,531,recipient_only
+1990-1994,Estonia,0,5,366,recipient_only
+1990-1994,Ethiopia,0,1,530,recipient_only
+1990-1994,Fiji,0,2,950,recipient_only
+1990-1994,Gabon,0,3,481,recipient_only
+1990-1994,Georgia,0,1,372,recipient_only
+1990-1994,Ghana,0,3,452,recipient_only
+1990-1994,Guatemala,0,1,90,recipient_only
+1990-1994,Guinea,0,1,438,recipient_only
+1990-1994,Guinea-Bissau,0,4,404,recipient_only
+1990-1994,Iran,0,10,630,recipient_only
+1990-1994,Iraq,0,6,645,recipient_only
+1990-1994,Ireland,0,4,205,recipient_only
+1990-1994,Kuwait,0,11,690,recipient_only
+1990-1994,Laos,0,1,812,recipient_only
+1990-1994,Lesotho,0,1,570,recipient_only
+1990-1994,Liberia,0,2,450,recipient_only
+1990-1994,Lithuania,0,3,368,recipient_only
+1990-1994,Malawi,0,3,553,recipient_only
+1990-1994,Malaysia,0,3,820,recipient_only
+1990-1994,Maldives,0,1,781,recipient_only
+1990-1994,Mali,0,2,432,recipient_only
+1990-1994,Malta,0,2,338,recipient_only
+1990-1994,Mauritania,0,4,435,recipient_only
+1990-1994,Mauritius,0,2,590,recipient_only
+1990-1994,Morocco,0,5,600,recipient_only
+1990-1994,Myanmar,0,7,775,recipient_only
+1990-1994,Namibia,0,2,565,recipient_only
+1990-1994,Nepal,0,1,790,recipient_only
+1990-1994,Niger,0,1,436,recipient_only
+1990-1994,North Macedonia,0,1,343,recipient_only
+1990-1994,Papua New Guinea,0,4,910,recipient_only
+1990-1994,Paraguay,0,2,150,recipient_only
+1990-1994,Peru,0,14,135,recipient_only
+1990-1994,Philippines,0,7,840,recipient_only
+1990-1994,Rwanda,0,2,517,recipient_only
+1990-1994,Senegal,0,1,433,recipient_only
+1990-1994,Serbia,0,1,345,recipient_only
+1990-1994,Seychelles,0,1,591,recipient_only
+1990-1994,Sierra Leone,0,3,451,recipient_only
+1990-1994,Slovenia,0,1,349,recipient_only
+1990-1994,Solomon Islands,0,1,940,recipient_only
+1990-1994,Somalia,0,1,520,recipient_only
+1990-1994,Sri Lanka,0,10,780,recipient_only
+1990-1994,Sudan,0,2,625,recipient_only
+1990-1994,Tajikistan,0,1,702,recipient_only
+1990-1994,Tanzania,0,1,510,recipient_only
+1990-1994,Thailand,0,11,800,recipient_only
+1990-1994,Togo,0,3,461,recipient_only
+1990-1994,Tonga,0,1,955,recipient_only
+1990-1994,Tunisia,0,6,616,recipient_only
+1990-1994,Turkiye,0,10,640,recipient_only
+1990-1994,Uruguay,0,10,165,recipient_only
+1990-1994,Venezuela,0,9,101,recipient_only
+1990-1994,Viet Nam,0,1,816,recipient_only
+1990-1994,Yemen,0,2,679,recipient_only
+1990-1994,Zimbabwe,0,5,552,recipient_only
+1995-1999,Albania,0,1,339,recipient_only
+1995-1999,Algeria,0,13,615,recipient_only
+1995-1999,Angola,0,11,540,recipient_only
+1995-1999,Armenia,0,2,371,recipient_only
+1995-1999,Bahrain,0,3,692,recipient_only
+1995-1999,Bangladesh,0,7,771,recipient_only
+1995-1999,Belize,0,2,80,recipient_only
+1995-1999,Bolivia,0,2,145,recipient_only
+1995-1999,Bosnia-Herzegovina,0,7,346,recipient_only
+1995-1999,Botswana,0,5,571,recipient_only
+1995-1999,Brunei,0,6,835,recipient_only
+1995-1999,Burkina Faso,0,1,439,recipient_only
+1995-1999,Burundi,0,1,516,recipient_only
+1995-1999,Cabo Verde,0,2,402,recipient_only
+1995-1999,Cambodia,0,4,811,recipient_only
+1995-1999,Cameroon,0,3,471,recipient_only
+1995-1999,Chad,0,2,483,recipient_only
+1995-1999,Colombia,0,6,100,recipient_only
+1995-1999,Congo,0,4,484,recipient_only
+1995-1999,Cote d'Ivoire,0,2,437,recipient_only
+1995-1999,Croatia,0,4,344,recipient_only
+1995-1999,Djibouti,0,1,522,recipient_only
+1995-1999,Dominican Republic,0,2,42,recipient_only
+1995-1999,Ecuador,0,7,130,recipient_only
+1995-1999,El Salvador,0,2,92,recipient_only
+1995-1999,Equatorial Guinea,0,1,411,recipient_only
+1995-1999,Fiji,0,1,950,recipient_only
+1995-1999,Ghana,0,4,452,recipient_only
+1995-1999,Guatemala,0,3,90,recipient_only
+1995-1999,Guinea,0,1,438,recipient_only
+1995-1999,Ireland,0,4,205,recipient_only
+1995-1999,Jamaica,0,2,51,recipient_only
+1995-1999,Kenya,0,3,501,recipient_only
+1995-1999,Laos,0,2,812,recipient_only
+1995-1999,Latvia,0,5,367,recipient_only
+1995-1999,Lebanon,0,1,660,recipient_only
+1995-1999,Lesotho,0,1,570,recipient_only
+1995-1999,Lithuania,0,6,368,recipient_only
+1995-1999,Luxembourg,0,1,212,recipient_only
+1995-1999,Madagascar,0,2,580,recipient_only
+1995-1999,Maldives,0,2,781,recipient_only
+1995-1999,Mali,0,1,432,recipient_only
+1995-1999,Malta,0,4,338,recipient_only
+1995-1999,Mauritania,0,2,435,recipient_only
+1995-1999,Mauritius,0,2,590,recipient_only
+1995-1999,Mexico,0,7,70,recipient_only
+1995-1999,Morocco,0,3,600,recipient_only
+1995-1999,Mozambique,0,1,541,recipient_only
+1995-1999,Myanmar,0,5,775,recipient_only
+1995-1999,Namibia,0,4,565,recipient_only
+1995-1999,Nepal,0,1,790,recipient_only
+1995-1999,Niger,0,1,436,recipient_only
+1995-1999,Nigeria,0,2,475,recipient_only
+1995-1999,North Macedonia,0,8,343,recipient_only
+1995-1999,Oman,0,8,698,recipient_only
+1995-1999,Pakistan,0,12,770,recipient_only
+1995-1999,Papua New Guinea,0,1,910,recipient_only
+1995-1999,Paraguay,0,1,150,recipient_only
+1995-1999,Peru,0,12,135,recipient_only
+1995-1999,Philippines,0,6,840,recipient_only
+1995-1999,Portugal,0,3,235,recipient_only
+1995-1999,Rwanda,0,4,517,recipient_only
+1995-1999,Saudi Arabia,0,5,670,recipient_only
+1995-1999,Senegal,0,1,433,recipient_only
+1995-1999,Sierra Leone,0,4,451,recipient_only
+1995-1999,Slovenia,0,6,349,recipient_only
+1995-1999,Somalia,0,1,520,recipient_only
+1995-1999,Sudan,0,6,625,recipient_only
+1995-1999,Suriname,0,2,115,recipient_only
+1995-1999,Syria,0,2,652,recipient_only
+1995-1999,Thailand,0,16,800,recipient_only
+1995-1999,Togo,0,3,461,recipient_only
+1995-1999,Tonga,0,1,955,recipient_only
+1995-1999,Tunisia,0,6,616,recipient_only
+1995-1999,Uganda,0,6,500,recipient_only
+1995-1999,Uruguay,0,8,165,recipient_only
+1995-1999,Venezuela,0,8,101,recipient_only
+1995-1999,Viet Nam,0,4,816,recipient_only
+1995-1999,Yemen,0,4,679,recipient_only
+1995-1999,Zambia,0,1,551,recipient_only
+1995-1999,Zimbabwe,0,3,552,recipient_only
+2000-2004,Afghanistan,0,1,700,recipient_only
+2000-2004,Albania,0,1,339,recipient_only
+2000-2004,Algeria,0,9,615,recipient_only
+2000-2004,Armenia,0,3,371,recipient_only
+2000-2004,Azerbaijan,0,5,373,recipient_only
+2000-2004,Bahamas,0,1,31,recipient_only
+2000-2004,Bangladesh,0,11,771,recipient_only
+2000-2004,Belize,0,1,80,recipient_only
+2000-2004,Benin,0,1,434,recipient_only
+2000-2004,Bhutan,0,1,760,recipient_only
+2000-2004,Bolivia,0,4,145,recipient_only
+2000-2004,Botswana,0,5,571,recipient_only
+2000-2004,Brunei,0,2,835,recipient_only
+2000-2004,Burundi,0,1,516,recipient_only
+2000-2004,Cabo Verde,0,1,402,recipient_only
+2000-2004,Cameroon,0,3,471,recipient_only
+2000-2004,Chad,0,1,483,recipient_only
+2000-2004,Congo,0,2,484,recipient_only
+2000-2004,Cote d'Ivoire,0,7,437,recipient_only
+2000-2004,Cuba,0,1,40,recipient_only
+2000-2004,Cyprus,0,5,352,recipient_only
+2000-2004,DR Congo,0,4,490,recipient_only
+2000-2004,Djibouti,0,2,522,recipient_only
+2000-2004,Dominican Republic,0,3,42,recipient_only
+2000-2004,Ecuador,0,4,130,recipient_only
+2000-2004,Egypt,0,7,651,recipient_only
+2000-2004,El Salvador,0,1,92,recipient_only
+2000-2004,Equatorial Guinea,0,1,411,recipient_only
+2000-2004,Eritrea,0,4,531,recipient_only
+2000-2004,Estonia,0,5,366,recipient_only
+2000-2004,Ethiopia,0,5,530,recipient_only
+2000-2004,Gabon,0,2,481,recipient_only
+2000-2004,Gambia,0,1,420,recipient_only
+2000-2004,Ghana,0,5,452,recipient_only
+2000-2004,Guinea,0,6,438,recipient_only
+2000-2004,Guyana,0,3,110,recipient_only
+2000-2004,Iraq,0,5,645,recipient_only
+2000-2004,Ireland,0,5,205,recipient_only
+2000-2004,Japan,0,5,740,recipient_only
+2000-2004,Kenya,0,1,501,recipient_only
+2000-2004,Kuwait,0,6,690,recipient_only
+2000-2004,Laos,0,1,812,recipient_only
+2000-2004,Latvia,0,7,367,recipient_only
+2000-2004,Lesotho,0,3,570,recipient_only
+2000-2004,Luxembourg,0,1,212,recipient_only
+2000-2004,Malaysia,0,13,820,recipient_only
+2000-2004,Mali,0,4,432,recipient_only
+2000-2004,Mauritania,0,5,435,recipient_only
+2000-2004,Mauritius,0,2,590,recipient_only
+2000-2004,Mexico,0,11,70,recipient_only
+2000-2004,Morocco,0,5,600,recipient_only
+2000-2004,Mozambique,0,1,541,recipient_only
+2000-2004,Myanmar,0,7,775,recipient_only
+2000-2004,Namibia,0,6,565,recipient_only
+2000-2004,Nepal,0,9,790,recipient_only
+2000-2004,North Macedonia,0,5,343,recipient_only
+2000-2004,Oman,0,8,698,recipient_only
+2000-2004,Paraguay,0,2,150,recipient_only
+2000-2004,Philippines,0,5,840,recipient_only
+2000-2004,Portugal,0,2,235,recipient_only
+2000-2004,Qatar,0,1,694,recipient_only
+2000-2004,Rwanda,0,1,517,recipient_only
+2000-2004,Saudi Arabia,0,7,670,recipient_only
+2000-2004,Slovenia,0,5,349,recipient_only
+2000-2004,Sri Lanka,0,11,780,recipient_only
+2000-2004,Sudan,0,4,625,recipient_only
+2000-2004,Suriname,0,1,115,recipient_only
+2000-2004,Syria,0,3,652,recipient_only
+2000-2004,Tanzania,0,3,510,recipient_only
+2000-2004,Trinidad and Tobago,0,2,52,recipient_only
+2000-2004,Tunisia,0,1,616,recipient_only
+2000-2004,Turkmenistan,0,2,701,recipient_only
+2000-2004,Uganda,0,7,500,recipient_only
+2000-2004,Viet Nam,0,5,816,recipient_only
+2000-2004,Yemen,0,6,679,recipient_only
+2000-2004,Zambia,0,2,551,recipient_only
+2000-2004,eSwatini,0,1,572,recipient_only
+2005-2009,Afghanistan,0,8,700,recipient_only
+2005-2009,Albania,0,2,339,recipient_only
+2005-2009,Algeria,0,8,615,recipient_only
+2005-2009,Angola,0,6,540,recipient_only
+2005-2009,Azerbaijan,0,5,373,recipient_only
+2005-2009,Bahamas,0,2,31,recipient_only
+2005-2009,Bahrain,0,5,692,recipient_only
+2005-2009,Bangladesh,0,6,771,recipient_only
+2005-2009,Barbados,0,1,53,recipient_only
+2005-2009,Benin,0,1,434,recipient_only
+2005-2009,Bolivia,0,5,145,recipient_only
+2005-2009,Botswana,0,2,571,recipient_only
+2005-2009,Brunei,0,2,835,recipient_only
+2005-2009,Burkina Faso,0,5,439,recipient_only
+2005-2009,Burundi,0,1,516,recipient_only
+2005-2009,Cabo Verde,0,1,402,recipient_only
+2005-2009,Cambodia,0,2,811,recipient_only
+2005-2009,Cameroon,0,2,471,recipient_only
+2005-2009,Central African Republic,0,2,482,recipient_only
+2005-2009,Chad,0,12,483,recipient_only
+2005-2009,Colombia,0,7,100,recipient_only
+2005-2009,Comoros,0,1,581,recipient_only
+2005-2009,Congo,0,3,484,recipient_only
+2005-2009,Croatia,0,5,344,recipient_only
+2005-2009,Cyprus,0,4,352,recipient_only
+2005-2009,DR Congo,0,3,490,recipient_only
+2005-2009,Djibouti,0,1,522,recipient_only
+2005-2009,Dominican Republic,0,2,42,recipient_only
+2005-2009,Ecuador,0,10,130,recipient_only
+2005-2009,Egypt,0,8,651,recipient_only
+2005-2009,El Salvador,0,2,92,recipient_only
+2005-2009,Equatorial Guinea,0,6,411,recipient_only
+2005-2009,Eritrea,0,3,531,recipient_only
+2005-2009,Estonia,0,6,366,recipient_only
+2005-2009,Gabon,0,2,481,recipient_only
+2005-2009,Gambia,0,1,420,recipient_only
+2005-2009,Georgia,0,9,372,recipient_only
+2005-2009,Guatemala,0,1,90,recipient_only
+2005-2009,Guyana,0,1,110,recipient_only
+2005-2009,Honduras,0,1,91,recipient_only
+2005-2009,Iraq,0,15,645,recipient_only
+2005-2009,Jamaica,0,3,51,recipient_only
+2005-2009,Kenya,0,2,501,recipient_only
+2005-2009,Kuwait,0,3,690,recipient_only
+2005-2009,Laos,0,3,812,recipient_only
+2005-2009,Latvia,0,6,367,recipient_only
+2005-2009,Lebanon,0,6,660,recipient_only
+2005-2009,Lesotho,0,1,570,recipient_only
+2005-2009,Lithuania,0,5,368,recipient_only
+2005-2009,Malawi,0,1,553,recipient_only
+2005-2009,Malaysia,0,13,820,recipient_only
+2005-2009,Maldives,0,1,781,recipient_only
+2005-2009,Mali,0,2,432,recipient_only
+2005-2009,Malta,0,1,338,recipient_only
+2005-2009,Mexico,0,9,70,recipient_only
+2005-2009,Mongolia,0,1,712,recipient_only
+2005-2009,Morocco,0,5,600,recipient_only
+2005-2009,Myanmar,0,7,775,recipient_only
+2005-2009,Namibia,0,2,565,recipient_only
+2005-2009,Nepal,0,4,790,recipient_only
+2005-2009,Nicaragua,0,2,93,recipient_only
+2005-2009,Niger,0,3,436,recipient_only
+2005-2009,Nigeria,0,6,475,recipient_only
+2005-2009,North Macedonia,0,2,343,recipient_only
+2005-2009,Paraguay,0,1,150,recipient_only
+2005-2009,Peru,0,6,135,recipient_only
+2005-2009,Rwanda,0,4,517,recipient_only
+2005-2009,Senegal,0,5,433,recipient_only
+2005-2009,Seychelles,0,1,591,recipient_only
+2005-2009,Sierra Leone,0,1,451,recipient_only
+2005-2009,Slovenia,0,4,349,recipient_only
+2005-2009,South Sudan,0,1,626,recipient_only
+2005-2009,Sri Lanka,0,7,780,recipient_only
+2005-2009,Sudan,0,8,625,recipient_only
+2005-2009,Syria,0,5,652,recipient_only
+2005-2009,Tajikistan,0,1,702,recipient_only
+2005-2009,Tanzania,0,6,510,recipient_only
+2005-2009,Trinidad and Tobago,0,1,52,recipient_only
+2005-2009,Tunisia,0,2,616,recipient_only
+2005-2009,Turkmenistan,0,2,701,recipient_only
+2005-2009,Uganda,0,8,500,recipient_only
+2005-2009,Uruguay,0,9,165,recipient_only
+2005-2009,Yemen,0,6,679,recipient_only
+2005-2009,Zambia,0,4,551,recipient_only
+2005-2009,Zimbabwe,0,2,552,recipient_only
+2010-2014,Afghanistan,0,6,700,recipient_only
+2010-2014,Algeria,0,13,615,recipient_only
+2010-2014,Angola,0,5,540,recipient_only
+2010-2014,Armenia,0,3,371,recipient_only
+2010-2014,Azerbaijan,0,7,373,recipient_only
+2010-2014,Bahamas,0,1,31,recipient_only
+2010-2014,Bahrain,0,4,692,recipient_only
+2010-2014,Bangladesh,0,10,771,recipient_only
+2010-2014,Benin,0,3,434,recipient_only
+2010-2014,Bolivia,0,7,145,recipient_only
+2010-2014,Botswana,0,5,571,recipient_only
+2010-2014,Burkina Faso,0,6,439,recipient_only
+2010-2014,Burundi,0,2,516,recipient_only
+2010-2014,Cabo Verde,0,1,402,recipient_only
+2010-2014,Cambodia,0,7,811,recipient_only
+2010-2014,Cameroon,0,6,471,recipient_only
+2010-2014,Central African Republic,0,1,482,recipient_only
+2010-2014,Chad,0,8,483,recipient_only
+2010-2014,Comoros,0,1,581,recipient_only
+2010-2014,Congo,0,3,484,recipient_only
+2010-2014,Cote d'Ivoire,0,1,437,recipient_only
+2010-2014,Croatia,0,3,344,recipient_only
+2010-2014,Cyprus,0,3,352,recipient_only
+2010-2014,DR Congo,0,3,490,recipient_only
+2010-2014,Djibouti,0,6,522,recipient_only
+2010-2014,Dominican Republic,0,3,42,recipient_only
+2010-2014,Egypt,0,13,651,recipient_only
+2010-2014,El Salvador,0,2,92,recipient_only
+2010-2014,Equatorial Guinea,0,4,411,recipient_only
+2010-2014,Estonia,0,5,366,recipient_only
+2010-2014,Ethiopia,0,7,530,recipient_only
+2010-2014,Gabon,0,3,481,recipient_only
+2010-2014,Georgia,0,2,372,recipient_only
+2010-2014,Ghana,0,9,452,recipient_only
+2010-2014,Greece,0,6,350,recipient_only
+2010-2014,Guatemala,0,1,90,recipient_only
+2010-2014,Guinea,0,3,438,recipient_only
+2010-2014,Honduras,0,3,91,recipient_only
+2010-2014,Iceland,0,1,395,recipient_only
+2010-2014,Iraq,0,11,645,recipient_only
+2010-2014,Jamaica,0,2,51,recipient_only
+2010-2014,Japan,0,6,740,recipient_only
+2010-2014,Kazakhstan,0,9,705,recipient_only
+2010-2014,Kenya,0,8,501,recipient_only
+2010-2014,Kosovo,0,1,347,recipient_only
+2010-2014,Kuwait,0,5,690,recipient_only
+2010-2014,Laos,0,3,812,recipient_only
+2010-2014,Latvia,0,4,367,recipient_only
+2010-2014,Lebanon,0,6,660,recipient_only
+2010-2014,Lithuania,0,4,368,recipient_only
+2010-2014,Luxembourg,0,1,212,recipient_only
+2010-2014,Malawi,0,1,553,recipient_only
+2010-2014,Maldives,0,1,781,recipient_only
+2010-2014,Mali,0,5,432,recipient_only
+2010-2014,Malta,0,2,338,recipient_only
+2010-2014,Mauritania,0,8,435,recipient_only
+2010-2014,Mauritius,0,1,590,recipient_only
+2010-2014,Mexico,0,8,70,recipient_only
+2010-2014,Mongolia,0,1,712,recipient_only
+2010-2014,Morocco,0,8,600,recipient_only
+2010-2014,Mozambique,0,8,541,recipient_only
+2010-2014,Myanmar,0,8,775,recipient_only
+2010-2014,Namibia,0,4,565,recipient_only
+2010-2014,Nepal,0,1,790,recipient_only
+2010-2014,Nicaragua,0,1,93,recipient_only
+2010-2014,Niger,0,4,436,recipient_only
+2010-2014,Nigeria,0,14,475,recipient_only
+2010-2014,North Macedonia,0,2,343,recipient_only
+2010-2014,Oman,0,8,698,recipient_only
+2010-2014,Pakistan,0,14,770,recipient_only
+2010-2014,Papua New Guinea,0,1,910,recipient_only
+2010-2014,Paraguay,0,4,150,recipient_only
+2010-2014,Peru,0,8,135,recipient_only
+2010-2014,Philippines,0,5,840,recipient_only
+2010-2014,Qatar,0,6,694,recipient_only
+2010-2014,Rwanda,0,6,517,recipient_only
+2010-2014,Senegal,0,7,433,recipient_only
+2010-2014,Seychelles,0,4,591,recipient_only
+2010-2014,Sierra Leone,0,2,451,recipient_only
+2010-2014,Slovenia,0,4,349,recipient_only
+2010-2014,Somalia,0,3,520,recipient_only
+2010-2014,South Sudan,0,4,626,recipient_only
+2010-2014,Sri Lanka,0,5,780,recipient_only
+2010-2014,Suriname,0,2,115,recipient_only
+2010-2014,Syria,0,3,652,recipient_only
+2010-2014,Tajikistan,0,1,702,recipient_only
+2010-2014,Tanzania,0,2,510,recipient_only
+2010-2014,Thailand,0,15,800,recipient_only
+2010-2014,Timor-Leste,0,2,860,recipient_only
+2010-2014,Togo,0,1,461,recipient_only
+2010-2014,Trinidad and Tobago,0,2,52,recipient_only
+2010-2014,Tunisia,0,2,616,recipient_only
+2010-2014,Turkmenistan,0,9,701,recipient_only
+2010-2014,Uganda,0,6,500,recipient_only
+2010-2014,Uruguay,0,3,165,recipient_only
+2010-2014,Venezuela,0,8,101,recipient_only
+2010-2014,Viet Nam,0,10,816,recipient_only
+2010-2014,Yemen,0,9,679,recipient_only
+2010-2014,Zambia,0,4,551,recipient_only
+2015-2019,Afghanistan,0,7,700,recipient_only
+2015-2019,Albania,0,3,339,recipient_only
+2015-2019,Algeria,0,12,615,recipient_only
+2015-2019,Angola,0,12,540,recipient_only
+2015-2019,Argentina,0,6,160,recipient_only
+2015-2019,Armenia,0,2,371,recipient_only
+2015-2019,Azerbaijan,0,9,373,recipient_only
+2015-2019,Bahrain,0,10,692,recipient_only
+2015-2019,Bangladesh,0,14,771,recipient_only
+2015-2019,Belize,0,1,80,recipient_only
+2015-2019,Benin,0,1,434,recipient_only
+2015-2019,Bhutan,0,1,760,recipient_only
+2015-2019,Bolivia,0,4,145,recipient_only
+2015-2019,Bosnia-Herzegovina,0,1,346,recipient_only
+2015-2019,Botswana,0,5,571,recipient_only
+2015-2019,Burkina Faso,0,9,439,recipient_only
+2015-2019,Burundi,0,2,516,recipient_only
+2015-2019,Cabo Verde,0,1,402,recipient_only
+2015-2019,Cambodia,0,2,811,recipient_only
+2015-2019,Cameroon,0,8,471,recipient_only
+2015-2019,Central African Republic,0,1,482,recipient_only
+2015-2019,Chad,0,4,483,recipient_only
+2015-2019,Congo,0,2,484,recipient_only
+2015-2019,Costa Rica,0,1,94,recipient_only
+2015-2019,Cote d'Ivoire,0,9,437,recipient_only
+2015-2019,Cyprus,0,3,352,recipient_only
+2015-2019,DR Congo,0,4,490,recipient_only
+2015-2019,Djibouti,0,4,522,recipient_only
+2015-2019,Egypt,0,13,651,recipient_only
+2015-2019,El Salvador,0,3,92,recipient_only
+2015-2019,Equatorial Guinea,0,2,411,recipient_only
+2015-2019,Ethiopia,0,7,530,recipient_only
+2015-2019,Fiji,0,1,950,recipient_only
+2015-2019,Gabon,0,3,481,recipient_only
+2015-2019,Ghana,0,5,452,recipient_only
+2015-2019,Guatemala,0,4,90,recipient_only
+2015-2019,Guinea,0,2,438,recipient_only
+2015-2019,Guyana,0,2,110,recipient_only
+2015-2019,Honduras,0,4,91,recipient_only
+2015-2019,Hungary,0,4,310,recipient_only
+2015-2019,Iraq,0,15,645,recipient_only
+2015-2019,Jamaica,0,4,51,recipient_only
+2015-2019,Kazakhstan,0,8,705,recipient_only
+2015-2019,Kenya,0,8,501,recipient_only
+2015-2019,Kosovo,0,1,347,recipient_only
+2015-2019,Kuwait,0,6,690,recipient_only
+2015-2019,Laos,0,3,812,recipient_only
+2015-2019,Latvia,0,6,367,recipient_only
+2015-2019,Lebanon,0,7,660,recipient_only
+2015-2019,Lesotho,0,1,570,recipient_only
+2015-2019,Liberia,0,1,450,recipient_only
+2015-2019,Libya,0,2,620,recipient_only
+2015-2019,Luxembourg,0,1,212,recipient_only
+2015-2019,Madagascar,0,1,580,recipient_only
+2015-2019,Malawi,0,2,553,recipient_only
+2015-2019,Maldives,0,1,781,recipient_only
+2015-2019,Mali,0,10,432,recipient_only
+2015-2019,Mauritania,0,5,435,recipient_only
+2015-2019,Mauritius,0,2,590,recipient_only
+2015-2019,Mongolia,0,1,712,recipient_only
+2015-2019,Morocco,0,4,600,recipient_only
+2015-2019,Mozambique,0,5,541,recipient_only
+2015-2019,Myanmar,0,13,775,recipient_only
+2015-2019,Namibia,0,2,565,recipient_only
+2015-2019,Nepal,0,7,790,recipient_only
+2015-2019,Nicaragua,0,2,93,recipient_only
+2015-2019,Niger,0,4,436,recipient_only
+2015-2019,Nigeria,0,15,475,recipient_only
+2015-2019,North Macedonia,0,1,343,recipient_only
+2015-2019,Papua New Guinea,0,3,910,recipient_only
+2015-2019,Paraguay,0,1,150,recipient_only
+2015-2019,Peru,0,11,135,recipient_only
+2015-2019,Philippines,0,15,840,recipient_only
+2015-2019,Romania,0,6,360,recipient_only
+2015-2019,Rwanda,0,4,517,recipient_only
+2015-2019,Senegal,0,11,433,recipient_only
+2015-2019,Seychelles,0,1,591,recipient_only
+2015-2019,Sierra Leone,0,1,451,recipient_only
+2015-2019,Solomon Islands,0,1,940,recipient_only
+2015-2019,Somalia,0,5,520,recipient_only
+2015-2019,South Sudan,0,2,626,recipient_only
+2015-2019,Sri Lanka,0,4,780,recipient_only
+2015-2019,Sudan,0,5,625,recipient_only
+2015-2019,Suriname,0,1,115,recipient_only
+2015-2019,Syria,0,2,652,recipient_only
+2015-2019,Tajikistan,0,2,702,recipient_only
+2015-2019,Tanzania,0,3,510,recipient_only
+2015-2019,Togo,0,2,461,recipient_only
+2015-2019,Tonga,0,1,955,recipient_only
+2015-2019,Trinidad and Tobago,0,2,52,recipient_only
+2015-2019,Tunisia,0,8,616,recipient_only
+2015-2019,Turkmenistan,0,11,701,recipient_only
+2015-2019,Uruguay,0,5,165,recipient_only
+2015-2019,Venezuela,0,5,101,recipient_only
+2015-2019,Yemen,0,3,679,recipient_only
+2015-2019,Zambia,0,7,551,recipient_only
+2020-2024,Afghanistan,0,1,700,recipient_only
+2020-2024,Albania,0,3,339,recipient_only
+2020-2024,Algeria,0,7,615,recipient_only
+2020-2024,Angola,0,7,540,recipient_only
+2020-2024,Antigua and Barbuda,0,1,58,recipient_only
+2020-2024,Argentina,0,8,160,recipient_only
+2020-2024,Armenia,0,3,371,recipient_only
+2020-2024,Bahrain,0,4,692,recipient_only
+2020-2024,Bangladesh,0,10,771,recipient_only
+2020-2024,Belize,0,1,80,recipient_only
+2020-2024,Benin,0,6,434,recipient_only
+2020-2024,Bhutan,0,1,760,recipient_only
+2020-2024,Bolivia,0,2,145,recipient_only
+2020-2024,Botswana,0,4,571,recipient_only
+2020-2024,Brunei,0,3,835,recipient_only
+2020-2024,Burkina Faso,0,10,439,recipient_only
+2020-2024,Cambodia,0,3,811,recipient_only
+2020-2024,Cameroon,0,4,471,recipient_only
+2020-2024,Central African Republic,0,4,482,recipient_only
+2020-2024,Chad,0,7,483,recipient_only
+2020-2024,Congo,0,3,484,recipient_only
+2020-2024,Cote d'Ivoire,0,8,437,recipient_only
+2020-2024,DR Congo,0,5,490,recipient_only
+2020-2024,Djibouti,0,5,522,recipient_only
+2020-2024,Ecuador,0,7,130,recipient_only
+2020-2024,El Salvador,0,3,92,recipient_only
+2020-2024,Equatorial Guinea,0,1,411,recipient_only
+2020-2024,Ethiopia,0,6,530,recipient_only
+2020-2024,Fiji,0,1,950,recipient_only
+2020-2024,Gabon,0,5,481,recipient_only
+2020-2024,Gambia,0,1,420,recipient_only
+2020-2024,Georgia,0,3,372,recipient_only
+2020-2024,Ghana,0,8,452,recipient_only
+2020-2024,Guatemala,0,1,90,recipient_only
+2020-2024,Guinea,0,3,438,recipient_only
+2020-2024,Guyana,0,2,110,recipient_only
+2020-2024,Honduras,0,2,91,recipient_only
+2020-2024,Iraq,0,9,645,recipient_only
+2020-2024,Jamaica,0,3,51,recipient_only
+2020-2024,Kazakhstan,0,8,705,recipient_only
+2020-2024,Kenya,0,6,501,recipient_only
+2020-2024,Kosovo,0,2,347,recipient_only
+2020-2024,Kuwait,0,4,690,recipient_only
+2020-2024,Laos,0,2,812,recipient_only
+2020-2024,Lebanon,0,3,660,recipient_only
+2020-2024,Liberia,0,2,450,recipient_only
+2020-2024,Libya,0,1,620,recipient_only
+2020-2024,Luxembourg,0,4,212,recipient_only
+2020-2024,Madagascar,0,1,580,recipient_only
+2020-2024,Malawi,0,3,553,recipient_only
+2020-2024,Maldives,0,2,781,recipient_only
+2020-2024,Mali,0,8,432,recipient_only
+2020-2024,Malta,0,1,338,recipient_only
+2020-2024,Mauritania,0,3,435,recipient_only
+2020-2024,Mauritius,0,1,590,recipient_only
+2020-2024,Mexico,0,5,70,recipient_only
+2020-2024,Moldova,0,3,359,recipient_only
+2020-2024,Mongolia,0,2,712,recipient_only
+2020-2024,Mozambique,0,3,541,recipient_only
+2020-2024,Myanmar,0,6,775,recipient_only
+2020-2024,Namibia,0,2,565,recipient_only
+2020-2024,Nepal,0,1,790,recipient_only
+2020-2024,Niger,0,9,436,recipient_only
+2020-2024,Oman,0,4,698,recipient_only
+2020-2024,Papua New Guinea,0,2,910,recipient_only
+2020-2024,Paraguay,0,2,150,recipient_only
+2020-2024,Peru,0,6,135,recipient_only
+2020-2024,Philippines,0,14,840,recipient_only
+2020-2024,Rwanda,0,5,517,recipient_only
+2020-2024,Senegal,0,14,433,recipient_only
+2020-2024,Seychelles,0,1,591,recipient_only
+2020-2024,Solomon Islands,0,1,940,recipient_only
+2020-2024,Somalia,0,3,520,recipient_only
+2020-2024,South Sudan,0,1,626,recipient_only
+2020-2024,Sri Lanka,0,4,780,recipient_only
+2020-2024,Sudan,0,5,625,recipient_only
+2020-2024,Suriname,0,1,115,recipient_only
+2020-2024,Syria,0,1,652,recipient_only
+2020-2024,Tajikistan,0,2,702,recipient_only
+2020-2024,Tanzania,0,2,510,recipient_only
+2020-2024,Togo,0,5,461,recipient_only
+2020-2024,Tonga,0,1,955,recipient_only
+2020-2024,Trinidad and Tobago,0,1,52,recipient_only
+2020-2024,Tunisia,0,4,616,recipient_only
+2020-2024,Turkmenistan,0,11,701,recipient_only
+2020-2024,Uganda,0,12,500,recipient_only
+2020-2024,Uruguay,0,8,165,recipient_only
+2020-2024,Uzbekistan,0,4,704,recipient_only
+2020-2024,Vanuatu,0,1,935,recipient_only
+2020-2024,Venezuela,0,6,101,recipient_only
+2020-2024,Viet Nam,0,8,816,recipient_only
+2020-2024,Zambia,0,5,551,recipient_only
+2020-2024,Zimbabwe,0,1,552,recipient_only
+2020-2024,eSwatini,0,1,572,recipient_only
